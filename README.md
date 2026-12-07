@@ -18,7 +18,7 @@ Plain HTML and CSS, no dependencies, no build tools besides Python 3.12+, no coo
 ## Adding or correcting an entry
 
 Visitors can suggest a company or a correction on <https://theatrum.thinkopen.ro/suggest.html>: through the form
-(`submit.php` saves it on the server in `sugestii/sugestii.jsonl` and sends a notice by email), a GitHub issue
+(`submit.php` saves it on the server in `sugestii/sugestii.jsonl` and sends a notice by email, through SMTP when `sugestii/smtp.php` exists, see `smtp.exemplu.php`), a GitHub issue
 (the templates in `.github/ISSUE_TEMPLATE/`), a pull request or an email.
 
 To add an entry yourself, edit `data/companies.json` and run `python3 tools/build.py`.
