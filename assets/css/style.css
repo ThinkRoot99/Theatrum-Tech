@@ -247,3 +247,9 @@ footer p{margin:.3rem 0}
 .mesaj-ok{background:var(--aur-fond);border:1px solid var(--aur)}
 .mesaj-eroare{border:1px solid #c0392b;color:var(--cerneala)}
 @media (max-width:640px){.grila-f{grid-template-columns:1fr}.formular{padding:1.2rem}}
+
+/* butonul „Add a company” din meniul de sus */
+.sus nav{align-items:center}
+.sus nav a.adauga{color:var(--albastru);border:1px solid var(--aur);border-radius:999px;padding:.35rem .9rem;font-weight:500;white-space:nowrap;transition:background .2s}
+.sus nav a.adauga:hover,.sus nav a.adauga[aria-current]{background:var(--aur-fond);color:var(--cerneala);box-shadow:none}
+@media (max-width:640px){.sus nav a.adauga span{display:none}.sus nav a.adauga{padding:.3rem .7rem}}
