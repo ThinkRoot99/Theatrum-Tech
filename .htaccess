@@ -1,0 +1,42 @@
+# Theatrum Tech: fișiere statice. Fișier făcut de tools/build.py.
+ErrorDocument 404 /404.html
+Options -Indexes
+AddDefaultCharset utf-8
+AddType font/woff2 .woff2
+AddType application/atom+xml .xml
+AddType text/csv .csv
+
+# HTTPS și fără „www.”
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} off [OR]
+  RewriteCond %{HTTP_HOST} ^www\. [NC]
+  RewriteRule ^ https://theatrum.thinkopen.ro%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/csv application/javascript application/json application/atom+xml application/xml image/svg+xml
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header set Content-Security-Policy "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+  # stilul și scripturile au amprenta în adresă (?v=…), deci pot sta un an în browser
+  <FilesMatch "\.(css|js|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(png|svg|jpg|webp)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+  <FilesMatch "\.(json|csv)$">
+    Header set Access-Control-Allow-Origin "*"
+  </FilesMatch>
+</IfModule>
+
+# uneltele și datele de lucru nu sunt pentru vizitatori
+<FilesMatch "(?i)(\.(py|md|sh)$|^README|^LICENSE)">
+  Require all denied
+</FilesMatch>
+RedirectMatch 403 ^/(tools|data)(/|$)

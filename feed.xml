@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Theatrum Tech: new entries</title>
+  <subtitle>The atlas of European technology</subtitle>
+  <link href="https://theatrum.thinkopen.ro/"/>
+  <link rel="self" href="https://theatrum.thinkopen.ro/feed.xml"/>
+  <id>https://theatrum.thinkopen.ro/</id>
+  <updated>2026-12-07T12:00:00Z</updated>
+  <author><name>ThinkOpen</name></author>
+  <entry>
+    <title>Zalando (Germany)</title>
+    <link href="https://theatrum.thinkopen.ro/company/zalando.html"/>
+    <id>https://theatrum.thinkopen.ro/company/zalando.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Shopping &amp; travel"/>
+    <summary>Online fashion and lifestyle platform in more than 25 European countries.</summary>
+  </entry>
+  <entry>
+    <title>XING (Germany)</title>
+    <link href="https://theatrum.thinkopen.ro/company/xing.html"/>
+    <id>https://theatrum.thinkopen.ro/company/xing.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Messaging &amp; social"/>
+    <summary>Professional network for German-speaking countries, focused on jobs and recruiting, run by New Work SE.</summary>
+  </entry>
+  <entry>
+    <title>Wise (United Kingdom)</title>
+    <link href="https://theatrum.thinkopen.ro/company/wise.html"/>
+    <id>https://theatrum.thinkopen.ro/company/wise.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Payments &amp; finance"/>
+    <summary>International money transfers and multi-currency accounts at the real exchange rate.</summary>
+  </entry>
+  <entry>
+    <title>Wire (Switzerland)</title>
+    <link href="https://theatrum.thinkopen.ro/company/wire.html"/>
+    <id>https://theatrum.thinkopen.ro/company/wire.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Messaging &amp; social"/>
+    <summary>End-to-end encrypted messaging, calls and file sharing for teams and organisations.</summary>
+  </entry>
+  <entry>
+    <title>Vinted (Lithuania)</title>
+    <link href="https://theatrum.thinkopen.ro/company/vinted.html"/>
+    <id>https://theatrum.thinkopen.ro/company/vinted.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Shopping &amp; travel"/>
+    <summary>Marketplace for buying and selling second-hand clothes and other items.</summary>
+  </entry>
+  <entry>
+    <title>UpCloud (Finland)</title>
+    <link href="https://theatrum.thinkopen.ro/company/upcloud.html"/>
+    <id>https://theatrum.thinkopen.ro/company/upcloud.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Cloud &amp; hosting"/>
+    <summary>Finnish cloud provider known for fast cloud servers, with managed databases, Kubernetes and object storage.</summary>
+  </entry>
+  <entry>
+    <title>UiPath (Romania)</title>
+    <link href="https://theatrum.thinkopen.ro/company/uipath.html"/>
+    <id>https://theatrum.thinkopen.ro/company/uipath.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Business software"/>
+    <summary>Robotic process automation software, founded in Bucharest; today headquartered in New York.</summary>
+  </entry>
+  <entry>
+    <title>Ubisoft (France)</title>
+    <link href="https://theatrum.thinkopen.ro/company/ubisoft.html"/>
+    <id>https://theatrum.thinkopen.ro/company/ubisoft.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Games"/>
+    <summary>Video game publisher of Assassin&#x27;s Creed, Far Cry and Just Dance.</summary>
+  </entry>
+  <entry>
+    <title>TomTom (Netherlands)</title>
+    <link href="https://theatrum.thinkopen.ro/company/tomtom.html"/>
+    <id>https://theatrum.thinkopen.ro/company/tomtom.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Maps &amp; navigation"/>
+    <summary>Maps, traffic data and navigation software for carmakers and developers.</summary>
+  </entry>
+  <entry>
+    <title>Tines (Ireland)</title>
+    <link href="https://theatrum.thinkopen.ro/company/tines.html"/>
+    <id>https://theatrum.thinkopen.ro/company/tines.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Security &amp; privacy"/>
+    <summary>No-code automation for security and IT teams.</summary>
+  </entry>
+  <entry>
+    <title>Tidal (Norway)</title>
+    <link href="https://theatrum.thinkopen.ro/company/tidal.html"/>
+    <id>https://theatrum.thinkopen.ro/company/tidal.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Music, video &amp; streaming"/>
+    <summary>Hi-fi music streaming service that started in Norway; majority-owned by Block since 2021.</summary>
+  </entry>
+  <entry>
+    <title>Threema (Switzerland)</title>
+    <link href="https://theatrum.thinkopen.ro/company/threema.html"/>
+    <id>https://theatrum.thinkopen.ro/company/threema.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Messaging &amp; social"/>
+    <summary>Private messenger that needs no phone number or email, with open-source apps.</summary>
+  </entry>
+  <entry>
+    <title>The Document Foundation (Germany)</title>
+    <link href="https://theatrum.thinkopen.ro/company/the-document-foundation.html"/>
+    <id>https://theatrum.thinkopen.ro/company/the-document-foundation.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Office &amp; collaboration"/>
+    <summary>Non-profit foundation behind LibreOffice, the free office suite used by millions of people and public bodies.</summary>
+  </entry>
+  <entry>
+    <title>Teenage Engineering (Sweden)</title>
+    <link href="https://theatrum.thinkopen.ro/company/teenage-engineering.html"/>
+    <id>https://theatrum.thinkopen.ro/company/teenage-engineering.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Phones &amp; devices"/>
+    <summary>Synthesizers, speakers and design objects, known for the OP-1.</summary>
+  </entry>
+  <entry>
+    <title>TUXEDO Computers (Germany)</title>
+    <link href="https://theatrum.thinkopen.ro/company/tuxedo-computers.html"/>
+    <id>https://theatrum.thinkopen.ro/company/tuxedo-computers.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Phones &amp; devices"/>
+    <summary>Laptops and desktops built for Linux, assembled and supported in Germany.</summary>
+  </entry>
+  <entry>
+    <title>Synthesia (United Kingdom)</title>
+    <link href="https://theatrum.thinkopen.ro/company/synthesia.html"/>
+    <id>https://theatrum.thinkopen.ro/company/synthesia.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Artificial intelligence"/>
+    <summary>AI video generation with digital presenters, used for training and corporate videos.</summary>
+  </entry>
+  <entry>
+    <title>Supercell (Finland)</title>
+    <link href="https://theatrum.thinkopen.ro/company/supercell.html"/>
+    <id>https://theatrum.thinkopen.ro/company/supercell.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Games"/>
+    <summary>Mobile game studio behind Clash of Clans and Brawl Stars; majority-owned by Tencent.</summary>
+  </entry>
+  <entry>
+    <title>SoundCloud (Germany)</title>
+    <link href="https://theatrum.thinkopen.ro/company/soundcloud.html"/>
+    <id>https://theatrum.thinkopen.ro/company/soundcloud.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Music, video &amp; streaming"/>
+    <summary>Audio platform where independent artists upload and share their music.</summary>
+  </entry>
+  <entry>
+    <title>Software AG (Germany)</title>
+    <link href="https://theatrum.thinkopen.ro/company/software-ag.html"/>
+    <id>https://theatrum.thinkopen.ro/company/software-ag.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Business software"/>
+    <summary>Integration, API management and data software; owned by the US investor Silver Lake since 2023.</summary>
+  </entry>
+  <entry>
+    <title>Slimbook (Spain)</title>
+    <link href="https://theatrum.thinkopen.ro/company/slimbook.html"/>
+    <id>https://theatrum.thinkopen.ro/company/slimbook.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Phones &amp; devices"/>
+    <summary>Spanish laptops and mini PCs that ship with Linux.</summary>
+  </entry>
+  <entry>
+    <title>Skroutz (Greece)</title>
+    <link href="https://theatrum.thinkopen.ro/company/skroutz.html"/>
+    <id>https://theatrum.thinkopen.ro/company/skroutz.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Shopping &amp; travel"/>
+    <summary>Greece&#x27;s largest price comparison site and online marketplace.</summary>
+  </entry>
+  <entry>
+    <title>Simple Analytics (Netherlands)</title>
+    <link href="https://theatrum.thinkopen.ro/company/simple-analytics.html"/>
+    <id>https://theatrum.thinkopen.ro/company/simple-analytics.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Web analytics"/>
+    <summary>Website analytics that collect no personal data and need no cookie banner.</summary>
+  </entry>
+  <entry>
+    <title>Seznam.cz (Czechia)</title>
+    <link href="https://theatrum.thinkopen.ro/company/seznam-cz.html"/>
+    <id>https://theatrum.thinkopen.ro/company/seznam-cz.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Browsers &amp; search"/>
+    <summary>Czech search engine, email and news portal with its own maps (Mapy.com).</summary>
+  </entry>
+  <entry>
+    <title>Schwarz Digits (Germany)</title>
+    <link href="https://theatrum.thinkopen.ro/company/schwarz-digits.html"/>
+    <id>https://theatrum.thinkopen.ro/company/schwarz-digits.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Cloud &amp; hosting"/>
+    <summary>Digital arm of the Schwarz Group (Lidl, Kaufland): the STACKIT cloud and the XM Cyber security platform.</summary>
+  </entry>
+  <entry>
+    <title>Scaleway (France)</title>
+    <link href="https://theatrum.thinkopen.ro/company/scaleway.html"/>
+    <id>https://theatrum.thinkopen.ro/company/scaleway.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Cloud &amp; hosting"/>
+    <summary>Cloud platform of the iliad group: virtual machines, object storage, managed Kubernetes and GPUs for AI.</summary>
+  </entry>
+  <entry>
+    <title>Sage (United Kingdom)</title>
+    <link href="https://theatrum.thinkopen.ro/company/sage.html"/>
+    <id>https://theatrum.thinkopen.ro/company/sage.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Business software"/>
+    <summary>Accounting, payroll and business management software for small and medium companies.</summary>
+  </entry>
+  <entry>
+    <title>SUSE (Germany)</title>
+    <link href="https://theatrum.thinkopen.ro/company/suse.html"/>
+    <id>https://theatrum.thinkopen.ro/company/suse.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Operating systems &amp; desktops"/>
+    <summary>Enterprise Linux, Kubernetes management (Rancher) and the sponsor of the openSUSE community distribution.</summary>
+  </entry>
+  <entry>
+    <title>STMicroelectronics (Switzerland)</title>
+    <link href="https://theatrum.thinkopen.ro/company/stmicroelectronics.html"/>
+    <id>https://theatrum.thinkopen.ro/company/stmicroelectronics.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Semiconductors"/>
+    <summary>French-Italian chipmaker of microcontrollers (STM32), sensors and power chips.</summary>
+  </entry>
+  <entry>
+    <title>SHIFT (Germany)</title>
+    <link href="https://theatrum.thinkopen.ro/company/shift.html"/>
+    <id>https://theatrum.thinkopen.ro/company/shift.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Phones &amp; devices"/>
+    <summary>Repairable, modular smartphones developed by a family company in Germany.</summary>
+  </entry>
+  <entry>
+    <title>SAP (Germany)</title>
+    <link href="https://theatrum.thinkopen.ro/company/sap.html"/>
+    <id>https://theatrum.thinkopen.ro/company/sap.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Business software"/>
+    <summary>Business software (ERP) for finance, supply chain and human resources, used by most large companies.</summary>
+  </entry>
+  <entry>
+    <title>Revolut (United Kingdom)</title>
+    <link href="https://theatrum.thinkopen.ro/company/revolut.html"/>
+    <id>https://theatrum.thinkopen.ro/company/revolut.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Payments &amp; finance"/>
+    <summary>Banking app with multi-currency accounts, cards, savings and investments.</summary>
+  </entry>
+  <entry>
+    <title>Remedy Entertainment (Finland)</title>
+    <link href="https://theatrum.thinkopen.ro/company/remedy-entertainment.html"/>
+    <id>https://theatrum.thinkopen.ro/company/remedy-entertainment.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Games"/>
+    <summary>Finnish studio behind Max Payne, Control and Alan Wake.</summary>
+  </entry>
+  <entry>
+    <title>Raspberry Pi (United Kingdom)</title>
+    <link href="https://theatrum.thinkopen.ro/company/raspberry-pi.html"/>
+    <id>https://theatrum.thinkopen.ro/company/raspberry-pi.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Phones &amp; devices"/>
+    <summary>Low-cost single-board computers for learning, hobby projects and industry.</summary>
+  </entry>
+  <entry>
+    <title>Qwant (France)</title>
+    <link href="https://theatrum.thinkopen.ro/company/qwant.html"/>
+    <id>https://theatrum.thinkopen.ro/company/qwant.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Browsers &amp; search"/>
+    <summary>Privacy-friendly search engine that does not track its users; builds a European search index with Ecosia.</summary>
+  </entry>
+  <entry>
+    <title>Qobuz (France)</title>
+    <link href="https://theatrum.thinkopen.ro/company/qobuz.html"/>
+    <id>https://theatrum.thinkopen.ro/company/qobuz.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Music, video &amp; streaming"/>
+    <summary>High-resolution music streaming and download store, with editorial content written by music journalists.</summary>
+  </entry>
+  <entry>
+    <title>Prezi (Hungary)</title>
+    <link href="https://theatrum.thinkopen.ro/company/prezi.html"/>
+    <id>https://theatrum.thinkopen.ro/company/prezi.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Office &amp; collaboration"/>
+    <summary>Presentation software with a zooming canvas instead of slides.</summary>
+  </entry>
+  <entry>
+    <title>Posteo (Germany)</title>
+    <link href="https://theatrum.thinkopen.ro/company/posteo.html"/>
+    <id>https://theatrum.thinkopen.ro/company/posteo.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Email"/>
+    <summary>Green, ad-free email that can be paid for anonymously, with calendar and address book.</summary>
+  </entry>
+  <entry>
+    <title>Pleo (Denmark)</title>
+    <link href="https://theatrum.thinkopen.ro/company/pleo.html"/>
+    <id>https://theatrum.thinkopen.ro/company/pleo.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Payments &amp; finance"/>
+    <summary>Company cards and automatic expense reports for small and medium businesses.</summary>
+  </entry>
+  <entry>
+    <title>Personio (Germany)</title>
+    <link href="https://theatrum.thinkopen.ro/company/personio.html"/>
+    <id>https://theatrum.thinkopen.ro/company/personio.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Business software"/>
+    <summary>HR software for small and medium companies: recruiting, absences, payroll and performance.</summary>
+  </entry>
+  <entry>
+    <title>Payhawk (Bulgaria)</title>
+    <link href="https://theatrum.thinkopen.ro/company/payhawk.html"/>
+    <id>https://theatrum.thinkopen.ro/company/payhawk.html</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="Payments &amp; finance"/>
+    <summary>Company cards, expenses and payments in one platform.</summary>
+  </entry>
+</feed>

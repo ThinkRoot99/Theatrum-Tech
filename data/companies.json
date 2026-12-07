@@ -1,0 +1,3071 @@
+{
+  "categories": {
+    "cloud": "Cloud & hosting",
+    "email": "Email",
+    "messaging": "Messaging & social",
+    "office": "Office & collaboration",
+    "dev": "Developer tools",
+    "os": "Operating systems & desktops",
+    "web": "Browsers & search",
+    "security": "Security & privacy",
+    "ai": "Artificial intelligence",
+    "media": "Music, video & streaming",
+    "maps": "Maps & navigation",
+    "analytics": "Web analytics",
+    "devices": "Phones & devices",
+    "chips": "Semiconductors",
+    "network": "Telecom & networking",
+    "business": "Business software",
+    "fintech": "Payments & finance",
+    "commerce": "Shopping & travel",
+    "games": "Games"
+  },
+  "companies": [
+    {
+      "slug": "adyen",
+      "name": "Adyen",
+      "url": "https://www.adyen.com",
+      "country": "NL",
+      "city": "Amsterdam",
+      "founded": 2006,
+      "category": "fintech",
+      "description": "Payment platform for online and in-store payments, used by many global brands.",
+      "products": [
+        "Adyen payments"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Stripe",
+        "PayPal"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "aleph-alpha",
+      "name": "Aleph Alpha",
+      "url": "https://aleph-alpha.com",
+      "country": "DE",
+      "city": "Heidelberg",
+      "founded": 2019,
+      "category": "ai",
+      "description": "Sovereign AI for companies and public administration, with models run in Europe.",
+      "products": [
+        "PhariaAI"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Azure OpenAI"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "allegro",
+      "name": "Allegro",
+      "url": "https://allegro.pl",
+      "country": "PL",
+      "city": "Poznań",
+      "founded": 1999,
+      "category": "commerce",
+      "description": "Poland's largest online marketplace, also present in Czechia, Slovakia and Hungary.",
+      "products": [
+        "Allegro"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Amazon",
+        "eBay"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "allview",
+      "name": "Allview",
+      "url": "https://www.allview.ro",
+      "country": "RO",
+      "city": "Brașov",
+      "founded": 2002,
+      "category": "devices",
+      "description": "Romanian brand of phones, tablets, TVs and home appliances, run by Visual Fan, which also works in energy and electric vehicles.",
+      "products": [
+        "Smartphones",
+        "Tablets",
+        "TVs"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Samsung",
+        "Xiaomi"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "arduino",
+      "name": "Arduino",
+      "url": "https://www.arduino.cc",
+      "country": "IT",
+      "city": "",
+      "founded": 2005,
+      "category": "devices",
+      "description": "Open-source electronics boards and software for makers, schools and industry, started in Ivrea.",
+      "products": [
+        "Arduino UNO",
+        "Arduino IDE",
+        "Arduino Cloud"
+      ],
+      "open_source": "yes",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Raspberry Pi Pico"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "arm",
+      "name": "Arm",
+      "url": "https://www.arm.com",
+      "country": "GB",
+      "city": "Cambridge",
+      "founded": 1990,
+      "category": "chips",
+      "description": "Designs the processor architecture used in almost every smartphone; majority-owned by SoftBank.",
+      "products": [
+        "Cortex",
+        "Neoverse"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Intel x86"
+      ],
+      "owner": {
+        "name": "SoftBank",
+        "country": "JP"
+      },
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "aruba",
+      "name": "Aruba",
+      "url": "https://www.aruba.it",
+      "country": "IT",
+      "city": "",
+      "founded": 1994,
+      "category": "cloud",
+      "description": "Italian hosting, domains, email and cloud provider with its own data centres in Italy.",
+      "products": [
+        "Aruba Cloud",
+        "Hosting",
+        "PEC email"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "GoDaddy",
+        "AWS"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "asml",
+      "name": "ASML",
+      "url": "https://www.asml.com",
+      "country": "NL",
+      "city": "Veldhoven",
+      "founded": 1984,
+      "category": "chips",
+      "description": "The only maker of the EUV lithography machines needed to produce the most advanced chips.",
+      "products": [
+        "EUV lithography",
+        "DUV lithography"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "asseco",
+      "name": "Asseco",
+      "url": "https://asseco.com",
+      "country": "PL",
+      "city": "Rzeszów",
+      "founded": 1991,
+      "category": "business",
+      "description": "One of Europe's largest software groups, for banking, public administration and healthcare.",
+      "products": [
+        "Banking software",
+        "ERP"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Oracle"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "bang-olufsen",
+      "name": "Bang & Olufsen",
+      "url": "https://www.bang-olufsen.com",
+      "country": "DK",
+      "city": "Struer",
+      "founded": 1925,
+      "category": "devices",
+      "description": "Danish high-end speakers, headphones and televisions.",
+      "products": [
+        "Beosound",
+        "Beoplay"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Bose",
+        "Sonos"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "bbc-iplayer",
+      "name": "BBC iPlayer",
+      "url": "https://www.bbc.co.uk/iplayer",
+      "country": "GB",
+      "city": "London",
+      "founded": 2007,
+      "category": "media",
+      "description": "The BBC's streaming service for live TV and programmes on demand in the United Kingdom.",
+      "products": [
+        "BBC iPlayer",
+        "BBC Sounds"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Netflix",
+        "YouTube"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "bereal",
+      "name": "BeReal",
+      "url": "https://bereal.com",
+      "country": "FR",
+      "city": "Paris",
+      "founded": 2020,
+      "category": "messaging",
+      "description": "Photo-sharing app that asks everyone to post one unfiltered photo at the same random moment each day; owned by Voodoo.",
+      "products": [
+        "BeReal"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Instagram"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "bitdefender",
+      "name": "Bitdefender",
+      "url": "https://www.bitdefender.com",
+      "country": "RO",
+      "city": "Bucharest",
+      "founded": 2001,
+      "category": "security",
+      "description": "Antivirus and cybersecurity for homes and businesses, one of the largest security companies in Europe.",
+      "products": [
+        "Total Security",
+        "GravityZone"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Norton",
+        "McAfee"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "bitpanda",
+      "name": "Bitpanda",
+      "url": "https://www.bitpanda.com",
+      "country": "AT",
+      "city": "Vienna",
+      "founded": 2014,
+      "category": "fintech",
+      "description": "Investment platform for stocks, ETFs, crypto and precious metals, regulated in the EU.",
+      "products": [
+        "Bitpanda"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Robinhood",
+        "Coinbase"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "black-forest-labs",
+      "name": "Black Forest Labs",
+      "url": "https://bfl.ai",
+      "country": "DE",
+      "city": "Freiburg",
+      "founded": 2024,
+      "category": "ai",
+      "description": "Image generation models (FLUX), founded by the researchers behind Stable Diffusion.",
+      "products": [
+        "FLUX"
+      ],
+      "open_source": "partly",
+      "license": "",
+      "self_hostable": true,
+      "replaces": [
+        "Midjourney",
+        "DALL·E"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "bolt",
+      "name": "Bolt",
+      "url": "https://bolt.eu",
+      "country": "EE",
+      "city": "Tallinn",
+      "founded": 2013,
+      "category": "commerce",
+      "description": "Ride-hailing, scooters, car sharing and food delivery in more than 50 countries.",
+      "products": [
+        "Bolt Rides",
+        "Bolt Food"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Uber",
+        "Uber Eats"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "booking-com",
+      "name": "Booking.com",
+      "url": "https://www.booking.com",
+      "country": "NL",
+      "city": "Amsterdam",
+      "founded": 1996,
+      "category": "commerce",
+      "description": "Online travel agency for accommodation, flights and car rental; owned by the US group Booking Holdings.",
+      "products": [
+        "Booking.com"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Expedia",
+        "Airbnb"
+      ],
+      "owner": {
+        "name": "Booking Holdings",
+        "country": "US"
+      },
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "cabify",
+      "name": "Cabify",
+      "url": "https://cabify.com",
+      "country": "ES",
+      "city": "Madrid",
+      "founded": 2011,
+      "category": "commerce",
+      "description": "Ride-hailing in Spain and Latin America.",
+      "products": [
+        "Cabify"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Uber"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "canonical",
+      "name": "Canonical",
+      "url": "https://canonical.com",
+      "country": "GB",
+      "city": "London",
+      "founded": 2004,
+      "category": "os",
+      "description": "The company behind Ubuntu, one of the most widely used Linux distributions on desktops, servers and in the cloud.",
+      "products": [
+        "Ubuntu",
+        "Snap",
+        "MAAS"
+      ],
+      "open_source": "yes",
+      "license": "GPL-3.0",
+      "self_hostable": true,
+      "replaces": [
+        "Windows",
+        "macOS"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "ccp-games",
+      "name": "CCP Games",
+      "url": "https://www.ccpgames.com",
+      "country": "IS",
+      "city": "Reykjavík",
+      "founded": 1997,
+      "category": "games",
+      "description": "Icelandic studio behind EVE Online; owned by Pearl Abyss since 2018.",
+      "products": [
+        "EVE Online"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [],
+      "owner": {
+        "name": "Pearl Abyss",
+        "country": "KR"
+      },
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "cd-projekt",
+      "name": "CD PROJEKT",
+      "url": "https://www.cdprojekt.com",
+      "country": "PL",
+      "city": "Warsaw",
+      "founded": 1994,
+      "category": "games",
+      "description": "Developer of The Witcher and Cyberpunk 2077 and owner of the GOG store for DRM-free games.",
+      "products": [
+        "The Witcher",
+        "Cyberpunk 2077",
+        "GOG"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Steam"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "celonis",
+      "name": "Celonis",
+      "url": "https://www.celonis.com",
+      "country": "DE",
+      "city": "Munich",
+      "founded": 2011,
+      "category": "business",
+      "description": "Process mining software that finds inefficiencies in a company's business processes.",
+      "products": [
+        "Celonis Platform"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "codeberg",
+      "name": "Codeberg",
+      "url": "https://codeberg.org",
+      "country": "DE",
+      "city": "Berlin",
+      "founded": 2019,
+      "category": "dev",
+      "description": "Non-profit, community-run Git hosting powered by Forgejo, run by the association Codeberg e.V.",
+      "products": [
+        "Codeberg",
+        "Codeberg Pages"
+      ],
+      "open_source": "yes",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "GitHub",
+        "GitLab.com"
+      ],
+      "owner": null,
+      "added": "2025-02-01",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "collabora",
+      "name": "Collabora",
+      "url": "https://www.collaboraonline.com",
+      "country": "GB",
+      "city": "Cambridge",
+      "founded": 2005,
+      "category": "office",
+      "description": "Collabora Online, the LibreOffice-based office suite for editing documents together in the browser.",
+      "products": [
+        "Collabora Online",
+        "Collabora Office"
+      ],
+      "open_source": "yes",
+      "license": "MPL-2.0",
+      "self_hostable": true,
+      "replaces": [
+        "Google Docs",
+        "Microsoft 365"
+      ],
+      "owner": null,
+      "added": "2025-02-10",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "cryptpad",
+      "name": "CryptPad",
+      "url": "https://cryptpad.org",
+      "country": "FR",
+      "city": "Paris",
+      "founded": 2016,
+      "category": "office",
+      "description": "End-to-end encrypted collaborative documents, spreadsheets, forms and whiteboards, developed by XWiki SAS.",
+      "products": [
+        "CryptPad"
+      ],
+      "open_source": "yes",
+      "license": "AGPL-3.0",
+      "self_hostable": true,
+      "replaces": [
+        "Google Docs",
+        "Google Forms"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "cyso-cloud",
+      "name": "Cyso Cloud",
+      "url": "https://cyso.com",
+      "country": "NL",
+      "city": "Alkmaar",
+      "founded": null,
+      "category": "cloud",
+      "description": "Dutch OpenStack cloud, known until 2025 as Fuga Cloud, running only in data centres in the Netherlands.",
+      "products": [
+        "Cyso Cloud"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "AWS",
+        "Azure"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "dailymotion",
+      "name": "Dailymotion",
+      "url": "https://www.dailymotion.com",
+      "country": "FR",
+      "city": "Paris",
+      "founded": 2005,
+      "category": "media",
+      "description": "Video-sharing platform, part of the Canal+ group.",
+      "products": [
+        "Dailymotion"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "YouTube"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "dassault-systemes",
+      "name": "Dassault Systèmes",
+      "url": "https://www.3ds.com",
+      "country": "FR",
+      "city": "Vélizy-Villacoublay",
+      "founded": 1981,
+      "category": "business",
+      "description": "3D design and product lifecycle software, including CATIA and SOLIDWORKS.",
+      "products": [
+        "CATIA",
+        "SOLIDWORKS",
+        "3DEXPERIENCE"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Autodesk",
+        "PTC"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "deepl",
+      "name": "DeepL",
+      "url": "https://www.deepl.com",
+      "country": "DE",
+      "city": "Cologne",
+      "founded": 2017,
+      "category": "ai",
+      "description": "AI translation and writing assistant, often rated more accurate than the big American services.",
+      "products": [
+        "DeepL Translator",
+        "DeepL Write"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Google Translate"
+      ],
+      "owner": null,
+      "added": "2025-02-01",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "deezer",
+      "name": "Deezer",
+      "url": "https://www.deezer.com",
+      "country": "FR",
+      "city": "Paris",
+      "founded": 2007,
+      "category": "media",
+      "description": "Music streaming service with more than 100 million tracks, available in over 180 countries.",
+      "products": [
+        "Deezer"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Apple Music",
+        "YouTube Music"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "ecosia",
+      "name": "Ecosia",
+      "url": "https://www.ecosia.org",
+      "country": "DE",
+      "city": "Berlin",
+      "founded": 2009,
+      "category": "web",
+      "description": "Search engine that uses its profits for climate action and has funded the planting of more than 200 million trees.",
+      "products": [
+        "Ecosia Search",
+        "Ecosia Browser"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Google Search",
+        "Bing"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "elastx",
+      "name": "Elastx",
+      "url": "https://elastx.se",
+      "country": "SE",
+      "city": "Stockholm",
+      "founded": null,
+      "category": "cloud",
+      "description": "Swedish OpenStack cloud with data centres in Sweden, aimed at companies with strict data protection needs.",
+      "products": [
+        "OpenStack Cloud",
+        "Kubernetes"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "AWS",
+        "Azure"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "element",
+      "name": "Element",
+      "url": "https://element.io",
+      "country": "GB",
+      "city": "London",
+      "founded": 2017,
+      "category": "messaging",
+      "description": "Secure chat and video calls built on Matrix, the open standard for decentralised communication; used by governments across Europe.",
+      "products": [
+        "Element",
+        "Element Server Suite"
+      ],
+      "open_source": "yes",
+      "license": "AGPL-3.0",
+      "self_hostable": true,
+      "replaces": [
+        "Slack",
+        "Discord",
+        "Microsoft Teams"
+      ],
+      "owner": null,
+      "added": "2025-01-15",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "ericsson",
+      "name": "Ericsson",
+      "url": "https://www.ericsson.com",
+      "country": "SE",
+      "city": "Stockholm",
+      "founded": 1876,
+      "category": "network",
+      "description": "Mobile network equipment and software, one of the world's largest suppliers of 5G.",
+      "products": [
+        "Ericsson Radio System",
+        "5G Core"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Huawei",
+        "Cisco"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "eset",
+      "name": "ESET",
+      "url": "https://www.eset.com",
+      "country": "SK",
+      "city": "Bratislava",
+      "founded": 1992,
+      "category": "security",
+      "description": "Slovak antivirus and endpoint security company, known for the NOD32 antivirus engine.",
+      "products": [
+        "ESET NOD32",
+        "ESET PROTECT"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Norton",
+        "McAfee"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "exoscale",
+      "name": "Exoscale",
+      "url": "https://www.exoscale.com",
+      "country": "CH",
+      "city": "Lausanne",
+      "founded": 2011,
+      "category": "cloud",
+      "description": "Swiss cloud provider, part of the A1 Group, with compute, object storage and managed databases in European zones.",
+      "products": [
+        "Compute",
+        "Object Storage",
+        "DBaaS"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "AWS",
+        "DigitalOcean"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "f-secure",
+      "name": "F-Secure",
+      "url": "https://www.f-secure.com",
+      "country": "FI",
+      "city": "Helsinki",
+      "founded": 1988,
+      "category": "security",
+      "description": "Finnish consumer security: antivirus, VPN, identity protection and scam protection.",
+      "products": [
+        "F-Secure Total"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Norton",
+        "McAfee"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "fairphone",
+      "name": "Fairphone",
+      "url": "https://www.fairphone.com",
+      "country": "NL",
+      "city": "Amsterdam",
+      "founded": 2013,
+      "category": "devices",
+      "description": "Modular smartphones and headphones designed to be repaired, made with fairer materials.",
+      "products": [
+        "Fairphone 6",
+        "Fairbuds"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "iPhone",
+        "Samsung Galaxy"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "forgejo",
+      "name": "Forgejo",
+      "url": "https://forgejo.org",
+      "country": "DE",
+      "city": "Berlin",
+      "founded": 2022,
+      "category": "dev",
+      "description": "Self-hosted software forge with Git, issues, pull requests and CI, a community project under Codeberg e.V.",
+      "products": [
+        "Forgejo"
+      ],
+      "open_source": "yes",
+      "license": "GPL-3.0",
+      "self_hostable": true,
+      "replaces": [
+        "GitHub",
+        "GitLab"
+      ],
+      "owner": null,
+      "added": "2025-03-01",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "gigaset",
+      "name": "Gigaset",
+      "url": "https://www.gigaset.com",
+      "country": "DE",
+      "city": "Bocholt",
+      "founded": null,
+      "category": "devices",
+      "description": "Cordless phones and smartphones assembled in Germany; the business has belonged to VTech since 2024.",
+      "products": [
+        "Cordless phones",
+        "Gigaset GS smartphones"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Panasonic"
+      ],
+      "owner": {
+        "name": "VTech",
+        "country": "HK"
+      },
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "glovo",
+      "name": "Glovo",
+      "url": "https://glovoapp.com",
+      "country": "ES",
+      "city": "Barcelona",
+      "founded": 2015,
+      "category": "commerce",
+      "description": "Delivery app for food, groceries and more; part of Delivery Hero.",
+      "products": [
+        "Glovo"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Uber Eats",
+        "DoorDash"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "here-technologies",
+      "name": "HERE Technologies",
+      "url": "https://www.here.com",
+      "country": "NL",
+      "city": "Amsterdam",
+      "founded": 2012,
+      "category": "maps",
+      "description": "Map data and location services for cars, logistics and apps, owned mostly by German carmakers.",
+      "products": [
+        "HERE WeGo",
+        "HERE platform"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Google Maps Platform"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "hetzner",
+      "name": "Hetzner",
+      "url": "https://www.hetzner.com",
+      "country": "DE",
+      "city": "Gunzenhausen",
+      "founded": 1997,
+      "category": "cloud",
+      "description": "Dedicated servers, cloud servers, storage and web hosting from its own data centres in Germany and Finland.",
+      "products": [
+        "Cloud",
+        "Dedicated servers",
+        "Storage Box"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "AWS",
+        "DigitalOcean",
+        "Linode"
+      ],
+      "owner": null,
+      "added": "2025-01-20",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "hexagon",
+      "name": "Hexagon",
+      "url": "https://hexagon.com",
+      "country": "SE",
+      "city": "Stockholm",
+      "founded": 1975,
+      "category": "business",
+      "description": "Measurement, sensor and software technology for industry, construction and mapping.",
+      "products": [
+        "Leica Geosystems",
+        "Hexagon Manufacturing Intelligence"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Trimble"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "hmd",
+      "name": "HMD",
+      "url": "https://www.hmd.com",
+      "country": "FI",
+      "city": "Espoo",
+      "founded": 2016,
+      "category": "devices",
+      "description": "Finnish maker of Nokia-branded and HMD phones, including repairable models.",
+      "products": [
+        "HMD phones",
+        "Nokia phones"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Samsung Galaxy",
+        "Xiaomi"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "infineon",
+      "name": "Infineon",
+      "url": "https://www.infineon.com",
+      "country": "DE",
+      "city": "Neubiberg",
+      "founded": 1999,
+      "category": "chips",
+      "description": "Semiconductors for cars, power systems and security; formerly the chip division of Siemens.",
+      "products": [
+        "Power semiconductors",
+        "Microcontrollers"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Texas Instruments"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "infobip",
+      "name": "Infobip",
+      "url": "https://www.infobip.com",
+      "country": "HR",
+      "city": "Vodnjan",
+      "founded": 2006,
+      "category": "network",
+      "description": "Cloud communications platform for SMS, WhatsApp, voice and email messaging for businesses.",
+      "products": [
+        "Infobip platform"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Twilio"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "infomaniak",
+      "name": "Infomaniak",
+      "url": "https://www.infomaniak.com",
+      "country": "CH",
+      "city": "Geneva",
+      "founded": null,
+      "category": "cloud",
+      "description": "Swiss hosting and cloud company with its own office suite, mail and storage, run on renewable energy.",
+      "products": [
+        "kSuite",
+        "kDrive",
+        "Public Cloud"
+      ],
+      "open_source": "partly",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Google Workspace",
+        "Dropbox"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "ionos",
+      "name": "IONOS",
+      "url": "https://www.ionos.com",
+      "country": "DE",
+      "city": "Montabaur",
+      "founded": 1988,
+      "category": "cloud",
+      "description": "Web hosting, domains and cloud services for small businesses, part of the United Internet group.",
+      "products": [
+        "Web hosting",
+        "Domains",
+        "IONOS Cloud"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "GoDaddy",
+        "AWS"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "jetbrains",
+      "name": "JetBrains",
+      "url": "https://www.jetbrains.com",
+      "country": "CZ",
+      "city": "Prague",
+      "founded": 2000,
+      "category": "dev",
+      "description": "Developer tools including IntelliJ IDEA, PyCharm and the Kotlin programming language.",
+      "products": [
+        "IntelliJ IDEA",
+        "PyCharm",
+        "Kotlin"
+      ],
+      "open_source": "partly",
+      "license": "Apache-2.0",
+      "self_hostable": false,
+      "replaces": [
+        "Visual Studio",
+        "VS Code"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "jolla",
+      "name": "Jolla",
+      "url": "https://jolla.com",
+      "country": "FI",
+      "city": "Tampere",
+      "founded": 2011,
+      "category": "os",
+      "description": "Finnish company behind Sailfish OS, a mobile operating system independent of Google and Apple.",
+      "products": [
+        "Sailfish OS",
+        "Jolla Mind2"
+      ],
+      "open_source": "partly",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Android",
+        "iOS"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "kde",
+      "name": "KDE",
+      "url": "https://kde.org",
+      "country": "DE",
+      "city": "Berlin",
+      "founded": 1996,
+      "category": "os",
+      "description": "International free software community behind the Plasma desktop and hundreds of apps, backed by KDE e.V.",
+      "products": [
+        "Plasma",
+        "Krita",
+        "Kdenlive"
+      ],
+      "open_source": "yes",
+      "license": "GPL-2.0",
+      "self_hostable": false,
+      "replaces": [
+        "Windows",
+        "macOS"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "klarna",
+      "name": "Klarna",
+      "url": "https://www.klarna.com",
+      "country": "SE",
+      "city": "Stockholm",
+      "founded": 2005,
+      "category": "fintech",
+      "description": "Payments and shopping app known for buy now, pay later.",
+      "products": [
+        "Klarna app",
+        "Pay in 3"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "PayPal",
+        "Afterpay"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "larian-studios",
+      "name": "Larian Studios",
+      "url": "https://larian.com",
+      "country": "BE",
+      "city": "Ghent",
+      "founded": 1996,
+      "category": "games",
+      "description": "Independent game studio behind Baldur's Gate 3 and the Divinity series.",
+      "products": [
+        "Baldur's Gate 3",
+        "Divinity: Original Sin"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "logitech",
+      "name": "Logitech",
+      "url": "https://www.logitech.com",
+      "country": "CH",
+      "city": "Lausanne",
+      "founded": 1981,
+      "category": "devices",
+      "description": "Mice, keyboards, webcams and gaming accessories; founded in Switzerland.",
+      "products": [
+        "MX series",
+        "Logitech G"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Microsoft accessories"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "macpaw",
+      "name": "MacPaw",
+      "url": "https://macpaw.com",
+      "country": "UA",
+      "city": "Kyiv",
+      "founded": 2008,
+      "category": "security",
+      "description": "Ukrainian maker of Mac software: CleanMyMac, the Setapp app subscription and the Moonlock security tools.",
+      "products": [
+        "CleanMyMac",
+        "Setapp",
+        "Moonlock"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "mailbox-org",
+      "name": "mailbox.org",
+      "url": "https://mailbox.org",
+      "country": "DE",
+      "city": "Berlin",
+      "founded": 2014,
+      "category": "email",
+      "description": "Ad-free email with calendar, contacts, storage and office tools, run by Heinlein Support.",
+      "products": [
+        "Mail",
+        "Drive",
+        "Video calls"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Gmail",
+        "Outlook"
+      ],
+      "owner": null,
+      "added": "2025-03-01",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "mastodon",
+      "name": "Mastodon",
+      "url": "https://joinmastodon.org",
+      "country": "DE",
+      "city": "Berlin",
+      "founded": 2016,
+      "category": "messaging",
+      "description": "Decentralised social network of independent servers in the fediverse, developed by the non-profit Mastodon gGmbH.",
+      "products": [
+        "Mastodon"
+      ],
+      "open_source": "yes",
+      "license": "AGPL-3.0",
+      "self_hostable": true,
+      "replaces": [
+        "X",
+        "Threads"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "maxcom",
+      "name": "Maxcom",
+      "url": "https://maxcom.pl",
+      "country": "PL",
+      "city": "Tychy",
+      "founded": null,
+      "category": "devices",
+      "description": "Polish maker of phones for seniors, smartphones and smartwatches.",
+      "products": [
+        "Mobile phones",
+        "Smartwatches"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Samsung",
+        "Xiaomi"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "mistral-ai",
+      "name": "Mistral AI",
+      "url": "https://mistral.ai",
+      "country": "FR",
+      "city": "Paris",
+      "founded": 2023,
+      "category": "ai",
+      "description": "Large language models, many of them with open weights, and the Le Chat assistant.",
+      "products": [
+        "Le Chat",
+        "Mistral Large",
+        "Codestral"
+      ],
+      "open_source": "partly",
+      "license": "Apache-2.0",
+      "self_hostable": true,
+      "replaces": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "mojeek",
+      "name": "Mojeek",
+      "url": "https://www.mojeek.com",
+      "country": "GB",
+      "city": "Brighton",
+      "founded": 2004,
+      "category": "web",
+      "description": "Independent search engine with its own index, built without tracking.",
+      "products": [
+        "Mojeek Search"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Google Search",
+        "Bing"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "mollie",
+      "name": "Mollie",
+      "url": "https://www.mollie.com",
+      "country": "NL",
+      "city": "Amsterdam",
+      "founded": 2004,
+      "category": "fintech",
+      "description": "Simple online payments for small and medium businesses across Europe.",
+      "products": [
+        "Mollie Payments"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Stripe",
+        "PayPal"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "mubi",
+      "name": "MUBI",
+      "url": "https://mubi.com",
+      "country": "GB",
+      "city": "London",
+      "founded": 2007,
+      "category": "media",
+      "description": "Streaming service, film distributor and producer for carefully chosen arthouse cinema.",
+      "products": [
+        "MUBI"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Netflix"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "mullvad-vpn",
+      "name": "Mullvad VPN",
+      "url": "https://mullvad.net",
+      "country": "SE",
+      "city": "Gothenburg",
+      "founded": 2009,
+      "category": "security",
+      "description": "VPN that asks for no email or personal details, can be paid for in cash and has open-source apps.",
+      "products": [
+        "Mullvad VPN",
+        "Mullvad Browser"
+      ],
+      "open_source": "partly",
+      "license": "GPL-3.0",
+      "self_hostable": false,
+      "replaces": [
+        "NordVPN",
+        "ExpressVPN"
+      ],
+      "owner": null,
+      "added": "2025-01-15",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "murena",
+      "name": "Murena",
+      "url": "https://murena.com",
+      "country": "FR",
+      "city": "Paris",
+      "founded": 2021,
+      "category": "os",
+      "description": "De-Googled smartphones and cloud running /e/OS, an Android-based system without Google services.",
+      "products": [
+        "/e/OS",
+        "Murena Workspace"
+      ],
+      "open_source": "yes",
+      "license": "GPL-3.0",
+      "self_hostable": false,
+      "replaces": [
+        "Android with Google",
+        "iOS"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "n26",
+      "name": "N26",
+      "url": "https://n26.com",
+      "country": "DE",
+      "city": "Berlin",
+      "founded": 2013,
+      "category": "fintech",
+      "description": "Mobile bank with a full German banking licence, available in many European countries.",
+      "products": [
+        "N26"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Chime"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "nextcloud",
+      "name": "Nextcloud",
+      "url": "https://nextcloud.com",
+      "country": "DE",
+      "city": "Stuttgart",
+      "founded": 2016,
+      "category": "office",
+      "description": "Self-hosted platform for files, calendar, contacts, chat, video calls and office documents.",
+      "products": [
+        "Nextcloud Hub",
+        "Nextcloud Talk",
+        "Nextcloud Office"
+      ],
+      "open_source": "yes",
+      "license": "AGPL-3.0",
+      "self_hostable": true,
+      "replaces": [
+        "Google Drive",
+        "Dropbox",
+        "Microsoft 365"
+      ],
+      "owner": null,
+      "added": "2025-01-15",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "nokia",
+      "name": "Nokia",
+      "url": "https://www.nokia.com",
+      "country": "FI",
+      "city": "Espoo",
+      "founded": 1865,
+      "category": "network",
+      "description": "Mobile and fixed network equipment, 5G and Nokia Bell Labs; Nokia phones are made by HMD.",
+      "products": [
+        "5G networks",
+        "Nokia Bell Labs"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Cisco",
+        "Huawei"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "nordic-semiconductor",
+      "name": "Nordic Semiconductor",
+      "url": "https://www.nordicsemi.com",
+      "country": "NO",
+      "city": "Trondheim",
+      "founded": 1983,
+      "category": "chips",
+      "description": "Low-power wireless chips for Bluetooth, Thread and cellular IoT devices.",
+      "products": [
+        "nRF52",
+        "nRF54"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Texas Instruments"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "nothing",
+      "name": "Nothing",
+      "url": "https://nothing.tech",
+      "country": "GB",
+      "city": "London",
+      "founded": 2020,
+      "category": "devices",
+      "description": "Smartphones and earbuds with a transparent design, founded by Carl Pei.",
+      "products": [
+        "Phone (3)",
+        "Ear"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "iPhone",
+        "Samsung Galaxy"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "nxp-semiconductors",
+      "name": "NXP Semiconductors",
+      "url": "https://www.nxp.com",
+      "country": "NL",
+      "city": "Eindhoven",
+      "founded": 2006,
+      "category": "chips",
+      "description": "Chips for cars, contactless payments (NFC) and industry; formerly part of Philips.",
+      "products": [
+        "NFC",
+        "i.MX",
+        "Automotive chips"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Qualcomm"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "odoo",
+      "name": "Odoo",
+      "url": "https://www.odoo.com",
+      "country": "BE",
+      "city": "",
+      "founded": 2005,
+      "category": "business",
+      "description": "Open-source business apps (ERP): accounting, sales, inventory, website and more, with a free community edition.",
+      "products": [
+        "Odoo Community",
+        "Odoo Enterprise"
+      ],
+      "open_source": "partly",
+      "license": "LGPL-3.0",
+      "self_hostable": true,
+      "replaces": [
+        "SAP Business One",
+        "NetSuite",
+        "Salesforce"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "olvid",
+      "name": "Olvid",
+      "url": "https://olvid.io",
+      "country": "FR",
+      "city": "Paris",
+      "founded": 2019,
+      "category": "messaging",
+      "description": "Encrypted messenger without phone numbers or a central directory, certified by the French security agency ANSSI.",
+      "products": [
+        "Olvid"
+      ],
+      "open_source": "partly",
+      "license": "AGPL-3.0",
+      "self_hostable": false,
+      "replaces": [
+        "WhatsApp",
+        "Signal"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "onlyoffice",
+      "name": "ONLYOFFICE",
+      "url": "https://www.onlyoffice.com",
+      "country": "LV",
+      "city": "Riga",
+      "founded": 2009,
+      "category": "office",
+      "description": "Office suite for documents, spreadsheets and presentations, with Microsoft Office compatibility, by Ascensio System SIA.",
+      "products": [
+        "Docs",
+        "DocSpace",
+        "Desktop Editors"
+      ],
+      "open_source": "yes",
+      "license": "AGPL-3.0",
+      "self_hostable": true,
+      "replaces": [
+        "Microsoft 365",
+        "Google Docs"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "opera",
+      "name": "Opera",
+      "url": "https://www.opera.com",
+      "country": "NO",
+      "city": "Oslo",
+      "founded": 1995,
+      "category": "web",
+      "description": "Web browsers for desktop and mobile, including Opera GX for gamers; majority-owned by Kunlun Tech.",
+      "products": [
+        "Opera",
+        "Opera GX",
+        "Opera Mini"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Chrome",
+        "Edge"
+      ],
+      "owner": {
+        "name": "Kunlun Tech",
+        "country": "CN"
+      },
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "organic-maps",
+      "name": "Organic Maps",
+      "url": "https://organicmaps.app",
+      "country": "EE",
+      "city": "Tallinn",
+      "founded": 2021,
+      "category": "maps",
+      "description": "Offline maps for hiking, cycling and driving, based on OpenStreetMap, with no ads or tracking.",
+      "products": [
+        "Organic Maps"
+      ],
+      "open_source": "yes",
+      "license": "Apache-2.0",
+      "self_hostable": false,
+      "replaces": [
+        "Google Maps",
+        "Apple Maps"
+      ],
+      "owner": null,
+      "added": "2025-02-10",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "osmand",
+      "name": "OsmAnd",
+      "url": "https://osmand.net",
+      "country": "NL",
+      "city": "",
+      "founded": 2010,
+      "category": "maps",
+      "description": "Offline maps and navigation based on OpenStreetMap, with detailed hiking and nautical features.",
+      "products": [
+        "OsmAnd"
+      ],
+      "open_source": "yes",
+      "license": "GPL-3.0",
+      "self_hostable": false,
+      "replaces": [
+        "Google Maps"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "outsystems",
+      "name": "OutSystems",
+      "url": "https://www.outsystems.com",
+      "country": "PT",
+      "city": "",
+      "founded": 2001,
+      "category": "dev",
+      "description": "Low-code platform for building business apps, founded in Portugal.",
+      "products": [
+        "OutSystems Platform"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Microsoft Power Apps"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "ovhcloud",
+      "name": "OVHcloud",
+      "url": "https://www.ovhcloud.com",
+      "country": "FR",
+      "city": "Roubaix",
+      "founded": 1999,
+      "category": "cloud",
+      "description": "Europe's largest cloud provider by data centre footprint: bare-metal servers, public and private cloud, web hosting and domains.",
+      "products": [
+        "Bare metal",
+        "Public Cloud",
+        "Web hosting"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "AWS",
+        "Google Cloud",
+        "Azure"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "paradox-interactive",
+      "name": "Paradox Interactive",
+      "url": "https://www.paradoxinteractive.com",
+      "country": "SE",
+      "city": "Stockholm",
+      "founded": 2004,
+      "category": "games",
+      "description": "Publisher and developer of grand strategy games such as Europa Universalis and Crusader Kings.",
+      "products": [
+        "Europa Universalis",
+        "Crusader Kings",
+        "Cities: Skylines"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "passbolt",
+      "name": "Passbolt",
+      "url": "https://www.passbolt.com",
+      "country": "LU",
+      "city": "Luxembourg",
+      "founded": 2016,
+      "category": "security",
+      "description": "Open-source password manager built for teams, which can be self-hosted.",
+      "products": [
+        "Passbolt"
+      ],
+      "open_source": "yes",
+      "license": "AGPL-3.0",
+      "self_hostable": true,
+      "replaces": [
+        "1Password",
+        "LastPass"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "payhawk",
+      "name": "Payhawk",
+      "url": "https://payhawk.com",
+      "country": "BG",
+      "city": "Sofia",
+      "founded": 2018,
+      "category": "fintech",
+      "description": "Company cards, expenses and payments in one platform.",
+      "products": [
+        "Payhawk"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Expensify",
+        "Ramp"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "personio",
+      "name": "Personio",
+      "url": "https://www.personio.com",
+      "country": "DE",
+      "city": "Munich",
+      "founded": 2015,
+      "category": "business",
+      "description": "HR software for small and medium companies: recruiting, absences, payroll and performance.",
+      "products": [
+        "Personio"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Workday",
+        "BambooHR"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "plausible-analytics",
+      "name": "Plausible Analytics",
+      "url": "https://plausible.io",
+      "country": "EE",
+      "city": "Tallinn",
+      "founded": 2019,
+      "category": "analytics",
+      "description": "Simple, privacy-friendly website analytics without cookies, which can also be self-hosted.",
+      "products": [
+        "Plausible"
+      ],
+      "open_source": "yes",
+      "license": "AGPL-3.0",
+      "self_hostable": true,
+      "replaces": [
+        "Google Analytics"
+      ],
+      "owner": null,
+      "added": "2025-01-20",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "pleo",
+      "name": "Pleo",
+      "url": "https://www.pleo.io",
+      "country": "DK",
+      "city": "Copenhagen",
+      "founded": 2015,
+      "category": "fintech",
+      "description": "Company cards and automatic expense reports for small and medium businesses.",
+      "products": [
+        "Pleo"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Expensify"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "posteo",
+      "name": "Posteo",
+      "url": "https://posteo.de",
+      "country": "DE",
+      "city": "Berlin",
+      "founded": 2009,
+      "category": "email",
+      "description": "Green, ad-free email that can be paid for anonymously, with calendar and address book.",
+      "products": [
+        "Mail",
+        "Calendar"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Gmail",
+        "Outlook"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "prezi",
+      "name": "Prezi",
+      "url": "https://prezi.com",
+      "country": "HU",
+      "city": "Budapest",
+      "founded": 2009,
+      "category": "office",
+      "description": "Presentation software with a zooming canvas instead of slides.",
+      "products": [
+        "Prezi Present",
+        "Prezi Video"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "PowerPoint",
+        "Google Slides"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "proton",
+      "name": "Proton",
+      "url": "https://proton.me",
+      "country": "CH",
+      "city": "Geneva",
+      "founded": 2014,
+      "category": "email",
+      "description": "Encrypted email, calendar, cloud storage, VPN and password manager, under Swiss privacy law.",
+      "products": [
+        "Proton Mail",
+        "Proton Drive",
+        "Proton VPN",
+        "Proton Pass"
+      ],
+      "open_source": "partly",
+      "license": "GPL-3.0",
+      "self_hostable": false,
+      "replaces": [
+        "Gmail",
+        "Google Drive",
+        "NordVPN",
+        "1Password"
+      ],
+      "owner": null,
+      "added": "2025-01-15",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "qobuz",
+      "name": "Qobuz",
+      "url": "https://www.qobuz.com",
+      "country": "FR",
+      "city": "Paris",
+      "founded": 2007,
+      "category": "media",
+      "description": "High-resolution music streaming and download store, with editorial content written by music journalists.",
+      "products": [
+        "Qobuz"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Apple Music",
+        "Amazon Music"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "quad9",
+      "name": "Quad9",
+      "url": "https://quad9.net",
+      "country": "CH",
+      "city": "Zurich",
+      "founded": 2016,
+      "category": "security",
+      "description": "Free, non-profit DNS resolver that blocks malicious domains and keeps no personal data.",
+      "products": [
+        "Quad9 DNS"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Google Public DNS",
+        "Cloudflare DNS"
+      ],
+      "owner": null,
+      "added": "2025-02-01",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "qwant",
+      "name": "Qwant",
+      "url": "https://www.qwant.com",
+      "country": "FR",
+      "city": "Paris",
+      "founded": 2011,
+      "category": "web",
+      "description": "Privacy-friendly search engine that does not track its users; builds a European search index with Ecosia.",
+      "products": [
+        "Qwant Search",
+        "Qwant Junior"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Google Search",
+        "Bing"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "raspberry-pi",
+      "name": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com",
+      "country": "GB",
+      "city": "Cambridge",
+      "founded": 2012,
+      "category": "devices",
+      "description": "Low-cost single-board computers for learning, hobby projects and industry.",
+      "products": [
+        "Raspberry Pi 5",
+        "Raspberry Pi Pico"
+      ],
+      "open_source": "partly",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Intel NUC"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "remedy-entertainment",
+      "name": "Remedy Entertainment",
+      "url": "https://www.remedygames.com",
+      "country": "FI",
+      "city": "Espoo",
+      "founded": 1995,
+      "category": "games",
+      "description": "Finnish studio behind Max Payne, Control and Alan Wake.",
+      "products": [
+        "Alan Wake 2",
+        "Control"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "revolut",
+      "name": "Revolut",
+      "url": "https://www.revolut.com",
+      "country": "GB",
+      "city": "London",
+      "founded": 2015,
+      "category": "fintech",
+      "description": "Banking app with multi-currency accounts, cards, savings and investments.",
+      "products": [
+        "Revolut"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "PayPal",
+        "Cash App"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "sage",
+      "name": "Sage",
+      "url": "https://www.sage.com",
+      "country": "GB",
+      "city": "Newcastle upon Tyne",
+      "founded": 1981,
+      "category": "business",
+      "description": "Accounting, payroll and business management software for small and medium companies.",
+      "products": [
+        "Sage Accounting",
+        "Sage Intacct"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "QuickBooks",
+        "Xero"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "sap",
+      "name": "SAP",
+      "url": "https://www.sap.com",
+      "country": "DE",
+      "city": "Walldorf",
+      "founded": 1972,
+      "category": "business",
+      "description": "Business software (ERP) for finance, supply chain and human resources, used by most large companies.",
+      "products": [
+        "S/4HANA",
+        "SuccessFactors"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Oracle",
+        "Microsoft Dynamics"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "scaleway",
+      "name": "Scaleway",
+      "url": "https://www.scaleway.com",
+      "country": "FR",
+      "city": "Paris",
+      "founded": 1999,
+      "category": "cloud",
+      "description": "Cloud platform of the iliad group: virtual machines, object storage, managed Kubernetes and GPUs for AI.",
+      "products": [
+        "Instances",
+        "Object Storage",
+        "Kapsule"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "AWS",
+        "Google Cloud"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "schwarz-digits",
+      "name": "Schwarz Digits",
+      "url": "https://schwarz-digits.de",
+      "country": "DE",
+      "city": "Neckarsulm",
+      "founded": 2023,
+      "category": "cloud",
+      "description": "Digital arm of the Schwarz Group (Lidl, Kaufland): the STACKIT cloud and the XM Cyber security platform.",
+      "products": [
+        "STACKIT",
+        "XM Cyber"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "AWS",
+        "Azure"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "seznam-cz",
+      "name": "Seznam.cz",
+      "url": "https://www.seznam.cz",
+      "country": "CZ",
+      "city": "Prague",
+      "founded": 1996,
+      "category": "web",
+      "description": "Czech search engine, email and news portal with its own maps (Mapy.com).",
+      "products": [
+        "Seznam Search",
+        "Email.cz",
+        "Mapy.com"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Google Search",
+        "Gmail",
+        "Google Maps"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "shift",
+      "name": "SHIFT",
+      "url": "https://www.shiftphones.com",
+      "country": "DE",
+      "city": "Wabern",
+      "founded": 2014,
+      "category": "devices",
+      "description": "Repairable, modular smartphones developed by a family company in Germany.",
+      "products": [
+        "SHIFTphone 8"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "iPhone",
+        "Samsung Galaxy"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "simple-analytics",
+      "name": "Simple Analytics",
+      "url": "https://www.simpleanalytics.com",
+      "country": "NL",
+      "city": "Amsterdam",
+      "founded": 2018,
+      "category": "analytics",
+      "description": "Website analytics that collect no personal data and need no cookie banner.",
+      "products": [
+        "Simple Analytics"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Google Analytics"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "skroutz",
+      "name": "Skroutz",
+      "url": "https://www.skroutz.gr",
+      "country": "GR",
+      "city": "Athens",
+      "founded": 2005,
+      "category": "commerce",
+      "description": "Greece's largest price comparison site and online marketplace.",
+      "products": [
+        "Skroutz"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Google Shopping",
+        "Amazon"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "slimbook",
+      "name": "Slimbook",
+      "url": "https://slimbook.com",
+      "country": "ES",
+      "city": "Valencia",
+      "founded": 2015,
+      "category": "devices",
+      "description": "Spanish laptops and mini PCs that ship with Linux.",
+      "products": [
+        "Slimbook laptops"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Dell",
+        "Lenovo"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "software-ag",
+      "name": "Software AG",
+      "url": "https://www.softwareag.com",
+      "country": "DE",
+      "city": "Darmstadt",
+      "founded": 1969,
+      "category": "business",
+      "description": "Integration, API management and data software; owned by the US investor Silver Lake since 2023.",
+      "products": [
+        "webMethods",
+        "Adabas"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "MuleSoft"
+      ],
+      "owner": {
+        "name": "Silver Lake",
+        "country": "US"
+      },
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "soundcloud",
+      "name": "SoundCloud",
+      "url": "https://soundcloud.com",
+      "country": "DE",
+      "city": "Berlin",
+      "founded": 2007,
+      "category": "media",
+      "description": "Audio platform where independent artists upload and share their music.",
+      "products": [
+        "SoundCloud",
+        "SoundCloud for Artists"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "YouTube Music"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "spotify",
+      "name": "Spotify",
+      "url": "https://www.spotify.com",
+      "country": "SE",
+      "city": "Stockholm",
+      "founded": 2006,
+      "category": "media",
+      "description": "Music and podcast streaming service, the most used in the world.",
+      "products": [
+        "Spotify"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Apple Music",
+        "YouTube Music"
+      ],
+      "owner": null,
+      "added": "2025-02-01",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "startpage",
+      "name": "Startpage",
+      "url": "https://www.startpage.com",
+      "country": "NL",
+      "city": "",
+      "founded": 2006,
+      "category": "web",
+      "description": "Private search engine that shows Google results without tracking or profiling its users.",
+      "products": [
+        "Startpage Search"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Google Search"
+      ],
+      "owner": null,
+      "added": "2025-02-01",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "stmicroelectronics",
+      "name": "STMicroelectronics",
+      "url": "https://www.st.com",
+      "country": "CH",
+      "city": "Geneva",
+      "founded": 1987,
+      "category": "chips",
+      "description": "French-Italian chipmaker of microcontrollers (STM32), sensors and power chips.",
+      "products": [
+        "STM32",
+        "Sensors"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Texas Instruments",
+        "Microchip"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "supercell",
+      "name": "Supercell",
+      "url": "https://supercell.com",
+      "country": "FI",
+      "city": "Helsinki",
+      "founded": 2010,
+      "category": "games",
+      "description": "Mobile game studio behind Clash of Clans and Brawl Stars; majority-owned by Tencent.",
+      "products": [
+        "Clash of Clans",
+        "Brawl Stars"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [],
+      "owner": {
+        "name": "Tencent",
+        "country": "CN"
+      },
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "suse",
+      "name": "SUSE",
+      "url": "https://www.suse.com",
+      "country": "DE",
+      "city": "Nuremberg",
+      "founded": 1992,
+      "category": "os",
+      "description": "Enterprise Linux, Kubernetes management (Rancher) and the sponsor of the openSUSE community distribution.",
+      "products": [
+        "SUSE Linux Enterprise",
+        "Rancher",
+        "openSUSE"
+      ],
+      "open_source": "yes",
+      "license": "GPL-2.0",
+      "self_hostable": true,
+      "replaces": [
+        "Red Hat Enterprise Linux",
+        "Windows Server"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "synthesia",
+      "name": "Synthesia",
+      "url": "https://www.synthesia.io",
+      "country": "GB",
+      "city": "London",
+      "founded": 2017,
+      "category": "ai",
+      "description": "AI video generation with digital presenters, used for training and corporate videos.",
+      "products": [
+        "Synthesia"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "HeyGen"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "teenage-engineering",
+      "name": "Teenage Engineering",
+      "url": "https://teenage.engineering",
+      "country": "SE",
+      "city": "Stockholm",
+      "founded": 2005,
+      "category": "devices",
+      "description": "Synthesizers, speakers and design objects, known for the OP-1.",
+      "products": [
+        "OP-1",
+        "Pocket Operators"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Korg",
+        "Roland"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "the-document-foundation",
+      "name": "The Document Foundation",
+      "url": "https://www.libreoffice.org",
+      "country": "DE",
+      "city": "Berlin",
+      "founded": 2010,
+      "category": "office",
+      "description": "Non-profit foundation behind LibreOffice, the free office suite used by millions of people and public bodies.",
+      "products": [
+        "LibreOffice"
+      ],
+      "open_source": "yes",
+      "license": "MPL-2.0",
+      "self_hostable": false,
+      "replaces": [
+        "Microsoft Office"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "threema",
+      "name": "Threema",
+      "url": "https://threema.ch",
+      "country": "CH",
+      "city": "Pfäffikon SZ",
+      "founded": 2012,
+      "category": "messaging",
+      "description": "Private messenger that needs no phone number or email, with open-source apps.",
+      "products": [
+        "Threema",
+        "Threema Work"
+      ],
+      "open_source": "partly",
+      "license": "AGPL-3.0",
+      "self_hostable": false,
+      "replaces": [
+        "WhatsApp",
+        "Telegram"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "tidal",
+      "name": "Tidal",
+      "url": "https://tidal.com",
+      "country": "NO",
+      "city": "Oslo",
+      "founded": 2014,
+      "category": "media",
+      "description": "Hi-fi music streaming service that started in Norway; majority-owned by Block since 2021.",
+      "products": [
+        "Tidal"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Apple Music",
+        "Amazon Music"
+      ],
+      "owner": {
+        "name": "Block",
+        "country": "US"
+      },
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "tines",
+      "name": "Tines",
+      "url": "https://www.tines.com",
+      "country": "IE",
+      "city": "Dublin",
+      "founded": 2018,
+      "category": "security",
+      "description": "No-code automation for security and IT teams.",
+      "products": [
+        "Tines"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "tomtom",
+      "name": "TomTom",
+      "url": "https://www.tomtom.com",
+      "country": "NL",
+      "city": "Amsterdam",
+      "founded": 1991,
+      "category": "maps",
+      "description": "Maps, traffic data and navigation software for carmakers and developers.",
+      "products": [
+        "TomTom Maps",
+        "TomTom GO"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Google Maps"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "tuta",
+      "name": "Tuta",
+      "url": "https://tuta.com",
+      "country": "DE",
+      "city": "Hanover",
+      "founded": 2011,
+      "category": "email",
+      "description": "End-to-end encrypted email and calendar, formerly Tutanota, with open-source apps.",
+      "products": [
+        "Tuta Mail",
+        "Tuta Calendar"
+      ],
+      "open_source": "partly",
+      "license": "GPL-3.0",
+      "self_hostable": false,
+      "replaces": [
+        "Gmail",
+        "Outlook",
+        "Google Calendar"
+      ],
+      "owner": null,
+      "added": "2025-01-15",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "tuxedo-computers",
+      "name": "TUXEDO Computers",
+      "url": "https://www.tuxedocomputers.com",
+      "country": "DE",
+      "city": "Augsburg",
+      "founded": 2004,
+      "category": "devices",
+      "description": "Laptops and desktops built for Linux, assembled and supported in Germany.",
+      "products": [
+        "TUXEDO laptops",
+        "TUXEDO OS"
+      ],
+      "open_source": "partly",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Dell",
+        "Lenovo"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "ubisoft",
+      "name": "Ubisoft",
+      "url": "https://www.ubisoft.com",
+      "country": "FR",
+      "city": "Saint-Mandé",
+      "founded": 1986,
+      "category": "games",
+      "description": "Video game publisher of Assassin's Creed, Far Cry and Just Dance.",
+      "products": [
+        "Assassin's Creed",
+        "Far Cry"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Electronic Arts"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "uipath",
+      "name": "UiPath",
+      "url": "https://www.uipath.com",
+      "country": "RO",
+      "city": "Bucharest",
+      "founded": 2005,
+      "category": "business",
+      "description": "Robotic process automation software, founded in Bucharest; today headquartered in New York.",
+      "products": [
+        "UiPath Platform"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Microsoft Power Automate"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "upcloud",
+      "name": "UpCloud",
+      "url": "https://upcloud.com",
+      "country": "FI",
+      "city": "Helsinki",
+      "founded": 2012,
+      "category": "cloud",
+      "description": "Finnish cloud provider known for fast cloud servers, with managed databases, Kubernetes and object storage.",
+      "products": [
+        "Cloud Servers",
+        "Managed Kubernetes"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "AWS",
+        "DigitalOcean",
+        "Linode"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "vaultwarden",
+      "name": "Vaultwarden",
+      "url": "https://github.com/dani-garcia/vaultwarden",
+      "country": "ES",
+      "city": "",
+      "founded": 2018,
+      "category": "security",
+      "description": "Lightweight, self-hosted server compatible with the Bitwarden apps; a community project started in Spain.",
+      "products": [
+        "Vaultwarden"
+      ],
+      "open_source": "yes",
+      "license": "AGPL-3.0",
+      "self_hostable": true,
+      "replaces": [
+        "LastPass",
+        "1Password"
+      ],
+      "owner": null,
+      "added": "2025-01-20",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "vinted",
+      "name": "Vinted",
+      "url": "https://www.vinted.com",
+      "country": "LT",
+      "city": "Vilnius",
+      "founded": 2008,
+      "category": "commerce",
+      "description": "Marketplace for buying and selling second-hand clothes and other items.",
+      "products": [
+        "Vinted"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "eBay",
+        "Depop"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "vivaldi",
+      "name": "Vivaldi",
+      "url": "https://vivaldi.com",
+      "country": "NO",
+      "city": "Oslo",
+      "founded": 2015,
+      "category": "web",
+      "description": "Highly customisable web browser with built-in mail, calendar and tracker blocking.",
+      "products": [
+        "Vivaldi Browser",
+        "Vivaldi Mail"
+      ],
+      "open_source": "partly",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Chrome",
+        "Edge"
+      ],
+      "owner": null,
+      "added": "2025-01-15",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "wire",
+      "name": "Wire",
+      "url": "https://wire.com",
+      "country": "CH",
+      "city": "Zug",
+      "founded": 2012,
+      "category": "messaging",
+      "description": "End-to-end encrypted messaging, calls and file sharing for teams and organisations.",
+      "products": [
+        "Wire"
+      ],
+      "open_source": "yes",
+      "license": "GPL-3.0",
+      "self_hostable": true,
+      "replaces": [
+        "Slack",
+        "Microsoft Teams"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "wise",
+      "name": "Wise",
+      "url": "https://wise.com",
+      "country": "GB",
+      "city": "London",
+      "founded": 2011,
+      "category": "fintech",
+      "description": "International money transfers and multi-currency accounts at the real exchange rate.",
+      "products": [
+        "Wise Account",
+        "Wise Business"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "PayPal",
+        "Western Union"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "xing",
+      "name": "XING",
+      "url": "https://www.xing.com",
+      "country": "DE",
+      "city": "Hamburg",
+      "founded": 2003,
+      "category": "messaging",
+      "description": "Professional network for German-speaking countries, focused on jobs and recruiting, run by New Work SE.",
+      "products": [
+        "XING"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "LinkedIn"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "slug": "zalando",
+      "name": "Zalando",
+      "url": "https://www.zalando.com",
+      "country": "DE",
+      "city": "Berlin",
+      "founded": 2008,
+      "category": "commerce",
+      "description": "Online fashion and lifestyle platform in more than 25 European countries.",
+      "products": [
+        "Zalando",
+        "Lounge by Zalando"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Amazon Fashion",
+        "Shein"
+      ],
+      "owner": null,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    }
+  ]
+}
