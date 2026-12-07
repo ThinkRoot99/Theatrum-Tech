@@ -136,19 +136,79 @@ foreach ($p as $k => $v) {
     }
 }
 $text .= "\nToate propunerile: sugestii/sugestii.jsonl pe server.\n";
-// Pe unele găzduiri mail() e oprită (atunci PHP 8 aruncă o eroare, nu un avertisment): propunerea rămâne salvată,
-// vizitatorul vede „Thank you”, iar motivul se notează în sugestii/erori.log.
+// Înștiințarea: prin SMTP dacă există sugestii/smtp.php (vezi smtp.exemplu.php), altfel prin mail().
+// Orice eroare se notează în sugestii/erori.log; propunerea rămâne oricum salvată, vizitatorul vede „Thank you”.
 $subiect = '=?UTF-8?B?' . base64_encode('Theatrum Tech: ' . ($fel === 'fix' ? 'corectură pentru ' : 'propunere: ') . $p['name']) . '?=';
-$antet = "From: Theatrum Tech <" . NOTIFICA . ">\r\nContent-Type: text/plain; charset=utf-8";
 try {
-    if (!function_exists('mail')) {
-        throw new RuntimeException('funcția mail() nu există pe acest server');
-    }
-    if (!@mail(NOTIFICA, $subiect, $text, $antet)) {
-        throw new RuntimeException('mail() a întors false: ' . (error_get_last()['message'] ?? 'fără mesaj'));
+    if (is_file(DOSAR . '/smtp.php')) {
+        smtp_trimite(require DOSAR . '/smtp.php', NOTIFICA, $subiect, $text);
+    } else {
+        if (!function_exists('mail')) {
+            throw new RuntimeException('funcția mail() nu există pe acest server');
+        }
+        if (!@mail(NOTIFICA, $subiect, $text, "From: Theatrum Tech <" . NOTIFICA . ">\r\nContent-Type: text/plain; charset=utf-8")) {
+            throw new RuntimeException('mail() a întors false: ' . (error_get_last()['message'] ?? 'fără mesaj'));
+        }
     }
 } catch (Throwable $err) {
     file_put_contents(DOSAR . '/erori.log', gmdate('c') . ' ' . $err->getMessage() . "\n", FILE_APPEND | LOCK_EX);
 }
 
 inapoi('sent=1');
+
+/**
+ * Trimite un e-mail text prin SMTP autentificat (SSL pe 465 sau STARTTLS pe 587), fără biblioteci.
+ * $c: ['host' => 'mail.thinkopen.ro', 'port' => 465, 'user' => 'contact@thinkopen.ro', 'pass' => '…']
+ */
+function smtp_trimite(array $c, string $catre, string $subiect, string $text): void
+{
+    $port = (int) ($c['port'] ?? 465);
+    $ctx = stream_context_create(['ssl' => ['peer_name' => $c['host'], 'verify_peer' => $c['verifica'] ?? true, 'verify_peer_name' => $c['verifica'] ?? true]]);
+    $ssl = (bool) ($c['ssl'] ?? ($port === 465));   // SSL de la început (465) sau STARTTLS (587)
+    $s = @stream_socket_client(($ssl ? 'ssl://' : 'tcp://') . $c['host'] . ':' . $port, $nr, $msg, 15, STREAM_CLIENT_CONNECT, $ctx);
+    if (!$s) {
+        throw new RuntimeException("SMTP: nu mă pot conecta la {$c['host']}:$port ($msg)");
+    }
+    stream_set_timeout($s, 15);
+    // $pas = eticheta din erori.log (niciodată textul trimis: la autentificare ar fi utilizatorul și parola)
+    $cere = function (?string $linie, int $cod, string $pas) use ($s): string {
+        if ($linie !== null) {
+            fwrite($s, $linie . "\r\n");
+        }
+        $r = '';
+        while (($l = fgets($s, 1024)) !== false) {
+            $r .= $l;
+            if (isset($l[3]) && $l[3] === ' ') {
+                break;
+            }
+        }
+        if ((int) substr($r, 0, 3) !== $cod) {
+            throw new RuntimeException("SMTP: $pas → " . trim($r));
+        }
+        return $r;
+    };
+    $gazda = $_SERVER['SERVER_NAME'] ?? 'localhost';
+    $cere(null, 220, 'salut');
+    $cere("EHLO $gazda", 250, 'EHLO');
+    if (!$ssl) {
+        $cere('STARTTLS', 220, 'STARTTLS');
+        if (!stream_socket_enable_crypto($s, true, STREAM_CRYPTO_METHOD_TLS_CLIENT)) {
+            throw new RuntimeException('SMTP: STARTTLS a eșuat');
+        }
+        $cere("EHLO $gazda", 250, 'EHLO');
+    }
+    $cere('AUTH LOGIN', 334, 'AUTH');
+    $cere(base64_encode($c['user']), 334, 'utilizator');
+    $cere(base64_encode($c['pass']), 235, 'parola (respinsă)');
+    $cere("MAIL FROM:<{$c['user']}>", 250, 'MAIL FROM');
+    $cere("RCPT TO:<$catre>", 250, 'RCPT TO');
+    $cere('DATA', 354, 'DATA');
+    $corp = preg_replace('/^\./m', '..', str_replace(["\r\n", "\r"], "\n", $text));
+    $mesaj = "From: Theatrum Tech <{$c['user']}>\r\nTo: <$catre>\r\nSubject: $subiect\r\nDate: " . date('r') .
+        "\r\nMessage-ID: <" . bin2hex(random_bytes(12)) . "@" . substr(strrchr($c['user'], '@'), 1) . ">\r\nMIME-Version: 1.0\r\n" .
+        "Content-Type: text/plain; charset=utf-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" .
+        chunk_split(base64_encode($corp)) . "\r\n.";
+    $cere($mesaj, 250, 'mesajul');
+    @fwrite($s, "QUIT\r\n");
+    fclose($s);
+}
