@@ -38,7 +38,7 @@ AddType text/csv .csv
 </IfModule>
 
 # uneltele și datele de lucru nu sunt pentru vizitatori
-<FilesMatch "(?i)(\.(py|md|sh)$|^README|^LICENSE)">
+<FilesMatch "(?i)(\.(py|md|sh)$|^README|^LICENSE|^smtp|^CHANGELOG)">
   Require all denied
 </FilesMatch>
 RedirectMatch 403 ^/(tools|data|sugestii)(/|$)
