@@ -82,6 +82,8 @@ def head(title, description, path, ld=None, og_type="website", robots=None):
     url = f"{SITE}/{path}" if path != "index.html" else f"{SITE}/"
     if path.endswith("/index.html"):
         url = f"{SITE}/{path[:-len('index.html')]}"
+    if len(title) > 60 and title.endswith(f" · {NAME}"):   # Google taie titlurile lungi: întâi pleacă numele site-ului
+        title = title[: -len(f" · {NAME}")]
     lds = "".join(f'\n<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -330,7 +332,7 @@ def companie(c):
     <p class="supra">{e(CATS[c["category"]])} · No. {nr:03d}</p>
     <h1>{e(c["name"])}</h1>
     <p class="lead">{e(c["description"])}</p>
-    <p><a class="buton" href="{e(c["url"])}" rel="noopener">Visit {e(c["name"])} <span aria-hidden="true">↗</span></a></p>
+    <p><a class="buton" href="{e(c["url"])}" rel="noopener">Visit {e(c["name"])} <svg class="sageata" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p>
   </header>
   <div class="co-grila">
     <dl class="fapte">{dl}</dl>
@@ -362,9 +364,10 @@ def categorie(k, v):
   {fir}
   <header class="pagina-cap"><p class="supra">Category</p><h1>{e(v)}</h1>
   <p class="lead">{len(lista)} {"company or project" if len(lista) == 1 else "companies and projects"} from {len(tari)} {"country" if len(tari) == 1 else "countries"}: {e(", ".join(tara(t) for t in tari))}.</p></header>
+  <h2 class="ascuns">All entries</h2>
   {lista_fise(lista)}
 </div>'''
-    pagina(f"category/{k}.html", f"European {v.lower()} companies · {NAME}",
+    pagina(f"category/{k}.html", f"{v}: European companies and projects · {NAME}",
            f"{len(lista)} European {v.lower()} companies and projects, with their country, licence and the services they replace.", corp, "", [ld_fir])
 
 
@@ -379,6 +382,7 @@ def tara_pag(cod):
     <p class="lead">{len(lista)} technology {"company or project" if len(lista) == 1 else "companies and projects"} from {e(tara(cod))}, in {e(", ".join(CATS[k].lower() for k in cats))}.</p></div>
     <div class="harta-mica">{harta(numar_pe_tari(CO), activ=cod)}</div>
   </header>
+  <h2 class="ascuns">All entries</h2>
   {lista_fise(lista)}
 </div>'''
     pagina(f"country/{cod.lower()}.html", f"Technology companies from {tara(cod)} · {NAME}",
@@ -603,7 +607,9 @@ AddType text/csv .csv
 </IfModule>
 
 <IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000"
   Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "DENY"
   Header set Referrer-Policy "strict-origin-when-cross-origin"
   Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
   Header set Content-Security-Policy "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
@@ -611,7 +617,7 @@ AddType text/csv .csv
   <FilesMatch "\.(css|js|woff2)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
-  <FilesMatch "\.(png|svg|jpg|webp)$">
+  <FilesMatch "\.(png|svg|jpg|webp|ico)$">
     Header set Cache-Control "public, max-age=604800"
   </FilesMatch>
   <FilesMatch "\.(json|csv)$">
@@ -624,6 +630,7 @@ AddType text/csv .csv
   Require all denied
 </FilesMatch>
 RedirectMatch 403 ^/(tools|data|sugestii)(/|$)
+RedirectMatch 403 /\.(?!well-known)
 """)
 
 

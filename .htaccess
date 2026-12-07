@@ -19,7 +19,9 @@ AddType text/csv .csv
 </IfModule>
 
 <IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000"
   Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "DENY"
   Header set Referrer-Policy "strict-origin-when-cross-origin"
   Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
   Header set Content-Security-Policy "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
@@ -27,7 +29,7 @@ AddType text/csv .csv
   <FilesMatch "\.(css|js|woff2)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
-  <FilesMatch "\.(png|svg|jpg|webp)$">
+  <FilesMatch "\.(png|svg|jpg|webp|ico)$">
     Header set Cache-Control "public, max-age=604800"
   </FilesMatch>
   <FilesMatch "\.(json|csv)$">
@@ -40,3 +42,4 @@ AddType text/csv .csv
   Require all denied
 </FilesMatch>
 RedirectMatch 403 ^/(tools|data|sugestii)(/|$)
+RedirectMatch 403 /\.(?!well-known)
