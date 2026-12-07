@@ -136,7 +136,19 @@ foreach ($p as $k => $v) {
     }
 }
 $text .= "\nToate propunerile: sugestii/sugestii.jsonl pe server.\n";
-@mail(NOTIFICA, '=?UTF-8?B?' . base64_encode('Theatrum Tech: ' . ($fel === 'fix' ? 'corectură pentru ' : 'propunere: ') . $p['name']) . '?=',
-    $text, "From: Theatrum Tech <" . NOTIFICA . ">\r\nContent-Type: text/plain; charset=utf-8");
+// Pe unele găzduiri mail() e oprită (atunci PHP 8 aruncă o eroare, nu un avertisment): propunerea rămâne salvată,
+// vizitatorul vede „Thank you”, iar motivul se notează în sugestii/erori.log.
+$subiect = '=?UTF-8?B?' . base64_encode('Theatrum Tech: ' . ($fel === 'fix' ? 'corectură pentru ' : 'propunere: ') . $p['name']) . '?=';
+$antet = "From: Theatrum Tech <" . NOTIFICA . ">\r\nContent-Type: text/plain; charset=utf-8";
+try {
+    if (!function_exists('mail')) {
+        throw new RuntimeException('funcția mail() nu există pe acest server');
+    }
+    if (!@mail(NOTIFICA, $subiect, $text, $antet)) {
+        throw new RuntimeException('mail() a întors false: ' . (error_get_last()['message'] ?? 'fără mesaj'));
+    }
+} catch (Throwable $err) {
+    file_put_contents(DOSAR . '/erori.log', gmdate('c') . ' ' . $err->getMessage() . "\n", FILE_APPEND | LOCK_EX);
+}
 
 inapoi('sent=1');
