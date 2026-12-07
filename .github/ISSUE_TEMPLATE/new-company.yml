@@ -1,0 +1,39 @@
+name: Suggest a company
+description: A European technology company or project that is missing from the atlas
+title: "New: "
+labels: ["new entry"]
+body:
+  - type: input
+    id: name
+    attributes: {label: Name}
+    validations: {required: true}
+  - type: input
+    id: url
+    attributes: {label: Website, placeholder: "https://"}
+    validations: {required: true}
+  - type: input
+    id: country
+    attributes: {label: Country and city, description: Where it was founded or where its main legal entity is}
+    validations: {required: true}
+  - type: input
+    id: founded
+    attributes: {label: Year founded}
+  - type: textarea
+    id: description
+    attributes: {label: What it makes, description: One or two sentences}
+    validations: {required: true}
+  - type: dropdown
+    id: open_source
+    attributes: {label: Open source, options: ["Yes, all of it", "Partly (the apps)", "No", "Not sure"]}
+  - type: input
+    id: licence
+    attributes: {label: Licence, placeholder: "AGPL-3.0"}
+  - type: dropdown
+    id: self_hostable
+    attributes: {label: Can it be self-hosted?, options: ["Yes", "No", "Not sure"]}
+  - type: input
+    id: replaces
+    attributes: {label: Which services can it replace?, placeholder: "Gmail, Google Drive"}
+  - type: input
+    id: source
+    attributes: {label: Source, description: A link that confirms the details}

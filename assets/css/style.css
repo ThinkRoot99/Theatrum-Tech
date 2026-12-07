@@ -217,3 +217,33 @@ footer p{margin:.3rem 0}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 .licenta{white-space:nowrap}
+
+/* ===== propune o companie ===== */
+.cai{list-style:none;margin:0 0 3rem;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1rem}
+.cai a{display:flex;flex-direction:column;gap:.3rem;height:100%;padding:1.2rem 1.3rem;background:var(--foaie);border:1px solid var(--linie);border-radius:12px;text-decoration:none;color:var(--cerneala);transition:border-color .2s,transform .2s}
+.cai a:hover{border-color:var(--aur);transform:translateY(-2px)}
+.cai strong{font:400 1.25rem/1.2 var(--serif)}
+.cai span:last-child{font-size:.9rem;color:var(--estompat)}
+.cai-n{font:400 .75rem var(--mono);color:var(--aur);letter-spacing:.1em}
+.formular{background:var(--foaie);border:1px solid var(--linie);border-radius:14px;padding:1.8rem;max-width:52rem}
+.formular h2{font-size:1.8rem;margin-bottom:1rem}
+.fel{border:0;padding:0;margin:0 0 1.2rem;display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}
+.fel legend{font:400 .75rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--estompat);margin-bottom:.5rem;padding:0}
+.fel label{display:flex;align-items:center;gap:.45rem}
+.fel input{accent-color:var(--albastru)}
+.grila-f{display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.2rem}
+.grila-f label{display:flex;flex-direction:column;gap:.3rem}
+.grila-f label[hidden],.grila-f span[hidden]{display:none}
+.grila-f .lat{grid-column:1/-1}
+.grila-f label>span{font:400 .75rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--estompat)}
+.grila-f input,.grila-f select,.grila-f textarea{font:400 1rem var(--sans);color:var(--cerneala);background:var(--fond);border:1px solid var(--linie-tare);border-radius:8px;padding:.6rem .7rem;width:100%}
+.grila-f textarea{resize:vertical}
+.grila-f input:focus,.grila-f select:focus,.grila-f textarea:focus{outline:2px solid var(--aur);outline-offset:0;border-color:transparent}
+.capcana{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.trimite{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin:1.4rem 0 0}
+.trimite .buton{margin:0;border:0;cursor:pointer;font:500 1rem var(--sans)}
+.trimite small{flex:1 1 18rem;color:var(--estompat)}
+.mesaj{padding:.8rem 1rem;border-radius:8px;margin:0 0 1.2rem}
+.mesaj-ok{background:var(--aur-fond);border:1px solid var(--aur)}
+.mesaj-eroare{border:1px solid #c0392b;color:var(--cerneala)}
+@media (max-width:640px){.grila-f{grid-template-columns:1fr}.formular{padding:1.2rem}}

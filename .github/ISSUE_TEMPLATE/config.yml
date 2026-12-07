@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: The suggestion form on the website
+    url: https://theatrum.thinkopen.ro/suggest.html
+    about: No GitHub account needed

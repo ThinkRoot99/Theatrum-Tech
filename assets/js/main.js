@@ -13,6 +13,39 @@
     try { localStorage.setItem("theatrum-tema", t); } catch (e) {}
   });
 
+  // formularul de propuneri: jetonul anti-spam, câmpurile pentru companie nouă sau corectură, mesajul după trimitere
+  var form = document.getElementById("propune");
+  if (form) {
+    var pf = new URLSearchParams(location.search), mesaj = document.getElementById("mesaj");
+    var texte = { sent: "Thank you! Your suggestion has arrived and will be checked soon.",
+      token: "The form expired or was sent too quickly. Please try again.",
+      limit: "Too many suggestions from your connection in the last hour. Please try again later.",
+      fields: "Please fill in the fields marked with *." };
+    var cheie = pf.has("sent") ? "sent" : pf.get("error");
+    if (cheie && texte[cheie]) { mesaj.textContent = texte[cheie]; mesaj.hidden = false; mesaj.className = "mesaj" + (cheie === "sent" ? " mesaj-ok" : " mesaj-eroare"); }
+    fetch("/submit.php?token", { cache: "no-store" }).then(function (r) { return r.json(); })
+      .then(function (d) { form.elements.token.value = d.token; }).catch(function () {});
+    function fel() {
+      var fix = form.elements.kind.value === "fix";
+      form.querySelectorAll(".doar-nou").forEach(function (el) { el.hidden = fix; });
+      form.querySelectorAll(".doar-fix").forEach(function (el) { el.hidden = !fix; });
+      form.elements.url.required = !fix; form.elements.country.required = !fix;
+      form.elements.fix_slug.required = fix; form.elements.note.required = fix;
+      form.elements.name.required = !fix;
+    }
+    form.querySelectorAll("input[name=kind]").forEach(function (r) { r.addEventListener("change", fel); });
+    form.elements.fix_slug.addEventListener("change", function () {
+      var o = form.elements.fix_slug.selectedOptions[0];
+      form.elements.name.value = o && o.value ? o.textContent : "";
+    });
+    if (pf.get("fix")) {
+      form.elements.kind.value = "fix";
+      form.elements.fix_slug.value = pf.get("fix");
+      form.elements.fix_slug.dispatchEvent(new Event("change"));
+    }
+    fel();
+  }
+
   var lista = document.querySelector("#atlas .fise");
   if (!lista) return;
   var fise = Array.prototype.slice.call(lista.children);

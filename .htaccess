@@ -39,4 +39,4 @@ AddType text/csv .csv
 <FilesMatch "(?i)(\.(py|md|sh)$|^README|^LICENSE)">
   Require all denied
 </FilesMatch>
-RedirectMatch 403 ^/(tools|data)(/|$)
+RedirectMatch 403 ^/(tools|data|sugestii)(/|$)

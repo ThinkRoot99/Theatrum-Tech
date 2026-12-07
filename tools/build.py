@@ -119,7 +119,7 @@ def head(title, description, path, ld=None, og_type="website", robots=None):
 
 
 def antet(activ=""):
-    nav = [("/#atlas", "Atlas", "atlas"), ("/alternatives.html", "Alternatives", "alternatives"), ("/countries.html", "Countries", "countries"), ("/about.html", "About", "about")]
+    nav = [("/#atlas", "Atlas", "atlas"), ("/alternatives.html", "Alternatives", "alternatives"), ("/countries.html", "Countries", "countries"), ("/about.html", "About", "about"), ("/suggest.html", "Suggest", "suggest")]
     links = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == activ else ""}>{t}</a>' for h, t, k in nav)
     return f'''<header class="sus">
   <div class="w">
@@ -134,7 +134,7 @@ def antet(activ=""):
 def subsol():
     return f'''<footer>
   <div class="w">
-    <nav aria-label="Footer"><a href="/#atlas">Atlas</a><a href="/alternatives.html">Alternatives</a><a href="/countries.html">Countries</a><a href="/about.html">About</a><a href="mailto:{EMAIL}">Contact</a><a href="{REPO_GITHUB}">Source code</a><a href="/companies.json">JSON</a><a href="/companies.csv">CSV</a><a href="/feed.xml">RSS</a></nav>
+    <nav aria-label="Footer"><a href="/#atlas">Atlas</a><a href="/alternatives.html">Alternatives</a><a href="/countries.html">Countries</a><a href="/about.html">About</a><a href="/suggest.html">Suggest a company</a><a href="mailto:{EMAIL}">Contact</a><a href="{REPO_GITHUB}">Source code</a><a href="/companies.json">JSON</a><a href="/companies.csv">CSV</a><a href="/feed.xml">RSS</a></nav>
     <p>Copyleft <span class="copyleft" aria-hidden="true">©</span> 2026 · {NAME} · A <a href="https://thinkopen.ro/">ThinkOpen</a> project.</p>
     <p>Data under CC BY-NC-SA 4.0, code under the MIT licence. Names and logos belong to their owners.</p>
   </div>
@@ -273,7 +273,7 @@ def prima():
     </div>
     <p class="rezultat" id="rezultat" aria-live="polite">{len(CO)} entries</p>
     {lista_fise(CO)}
-    <p class="nimic" id="nimic" hidden>Nothing matches yet. <a href="/about.html#contribute">Suggest a company</a>.</p>
+    <p class="nimic" id="nimic" hidden>Nothing matches yet. <a href="/suggest.html">Suggest a company</a>.</p>
   </div>
 </section>
 
@@ -336,7 +336,7 @@ def companie(c):
     <div>
       <section class="bloc"><h2>What it makes</h2><ul class="etichete">{prod}</ul></section>
       {inl}
-      <p class="nota">Added {e(c["added"])}, last checked {e(c["checked"])}. Something wrong or out of date? <a href="mailto:{EMAIL}?subject={e("Theatrum Tech: " + c["name"])}">Tell us</a>.</p>
+      <p class="nota">Added {e(c["added"])}, last checked {e(c["checked"])}. Something wrong or out of date? <a href="/suggest.html?fix={c["slug"]}#form">Suggest a correction</a>.</p>
     </div>
   </div>
   {vecini}
@@ -395,7 +395,7 @@ def tari_pag():
   <header class="pagina-cap"><p class="supra">Countries</p><h1>Where European tech comes from</h1>
   <p class="lead">{len(CO)} entries from {len(nt)} countries. The atlas counts a company where it was founded or where its main legal entity is, not where its servers or factories are.</p></header>
   <div class="tari-grila"><div class="harta-mare">{harta(nt)}</div><ul class="tari-lista">{rows}</ul></div>
-  <p class="nota">No entries yet from: {e(fara)}. <a href="/about.html#contribute">Suggest one</a>.</p>
+  <p class="nota">No entries yet from: {e(fara)}. <a href="/suggest.html">Suggest one</a>.</p>
 </div>'''
     pagina("countries.html", f"European technology by country · {NAME}",
            f"Technology companies and projects from {len(nt)} European countries, on a map of Europe.", corp, "countries", [ld_fir])
@@ -453,16 +453,76 @@ def despre():
     <li><strong>Instead of</strong>: the well-known services it can replace.</li>
   </ul>
   <h2 id="contribute">Suggest a company or a correction</h2>
-  <p>Write to <a href="mailto:{EMAIL}">{EMAIL}</a> or open an issue or a pull request on <a href="{REPO_GITHUB}">GitHub</a>. Send the name, the website, the country and what it makes; for a correction, what is wrong and a source.</p>
+  <p>Use the <a href="/suggest.html">suggestion page</a>: a form on this site, an issue or a pull request on <a href="{REPO_GITHUB}">GitHub</a>, or an email to <a href="mailto:{EMAIL}">{EMAIL}</a>. Every suggestion is checked before it is added.</p>
   <h2>The data</h2>
   <p>Everything in the atlas is available as <a href="/companies.json">JSON</a> and <a href="/companies.csv">CSV</a>, under the <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> licence: you can reuse it for non-commercial purposes, as long as you credit {NAME} and share your changes under the same licence. New entries also arrive in the <a href="/feed.xml">RSS feed</a>.</p>
   <h2>Privacy</h2>
   <p>This website uses no cookies, has no statistics and loads nothing from other servers. The server only keeps the usual access logs, for security. The light or dark choice is remembered in your own browser.</p>
+  <p>A suggestion sent through the form is kept only to check it and add the entry. The email address is optional and used only to answer you. Your IP address is not stored: only a scrambled fingerprint, for at most an hour, to stop floods of messages.</p>
   <h2>Who makes it</h2>
   <p>{NAME} is a <a href="https://thinkopen.ro/">ThinkOpen</a> project. It started in 2025 as EuroTech Atlas.</p>
   </div>
 </div>'''
     pagina("about.html", f"About · {NAME}", f"What {NAME} is, which companies get in, what the labels mean and how to suggest a company.", corp, "about", [ld_fir])
+
+
+def propune():
+    """Pagina prin care vizitatorii propun o companie nouă sau o corectură: formularul de pe site (submit.php),
+    un issue pe GitHub, un pull request sau un e-mail."""
+    fir, ld_fir = bc(("Suggest a company", None))
+    opt_tara = "".join(f'<option value="{k}">{e(v[0])}</option>' for k, v in sorted(TARI.items(), key=lambda kv: kv[1][0]))
+    opt_cat = "".join(f'<option value="{k}">{e(v)}</option>' for k, v in sorted(CATS.items(), key=lambda kv: kv[1]))
+    opt_co = "".join(f'<option value="{c["slug"]}">{e(c["name"])}</option>' for c in CO)
+    gh_nou = f"{REPO_GITHUB}/issues/new?template=new-company.yml"
+    gh_fix = f"{REPO_GITHUB}/issues/new?template=correction.yml"
+    from urllib.parse import quote
+    corp_mail = ("Company name:\nWebsite:\nCountry and city:\nYear founded:\nWhat it makes:\n"
+                 "Open source (yes / partly / no) and licence:\nCan it be self-hosted:\nWhich services it can replace:\nSource for the details:\n")
+    mail = f"mailto:{EMAIL}?subject={quote('Theatrum Tech: new company')}&body={quote(corp_mail)}"
+    corp = f"""<div class="w">
+  {fir}
+  <header class="pagina-cap"><p class="supra">Contribute</p><h1>Suggest a company</h1>
+  <p class="lead">Know a European technology company or project that is missing, or something here that is wrong or out of date? Choose the way that suits you; every suggestion is checked before it goes into the atlas.</p></header>
+  <ul class="cai">
+    <li><a href="#form"><span class="cai-n">1</span><strong>The form on this page</strong><span>No account needed. The quickest way.</span></a></li>
+    <li><a href="{gh_nou}" rel="noopener"><span class="cai-n">2</span><strong>An issue on GitHub</strong><span>A ready-made form; you can follow the discussion.</span></a></li>
+    <li><a href="{REPO_GITHUB}/blob/main/README.md#adding-or-correcting-an-entry" rel="noopener"><span class="cai-n">3</span><strong>A pull request</strong><span>Add the entry to data/companies.json yourself.</span></a></li>
+    <li><a href="{e(mail)}"><span class="cai-n">4</span><strong>An email</strong><span>To {EMAIL}, with a template to fill in.</span></a></li>
+  </ul>
+
+  <section class="formular" id="form">
+    <h2>The form</h2>
+    <p class="mesaj" id="mesaj" role="status" hidden></p>
+    <form method="post" action="/submit.php" id="propune">
+      <fieldset class="fel"><legend>What would you like to do?</legend>
+        <label><input type="radio" name="kind" value="new" checked> Suggest a new company or project</label>
+        <label><input type="radio" name="kind" value="fix"> Correct an entry</label>
+      </fieldset>
+      <div class="grila-f">
+        <label class="doar-fix" hidden><span>Which entry? *</span><select name="fix_slug"><option value="">Choose…</option>{opt_co}</select></label>
+        <label><span>Name *</span><input name="name" maxlength="100" required autocomplete="off"></label>
+        <label class="doar-nou"><span>Website *</span><input name="url" type="url" maxlength="300" placeholder="https://" required></label>
+        <label class="doar-nou"><span>Country *</span><select name="country" required><option value="">Choose…</option>{opt_tara}</select></label>
+        <label class="doar-nou"><span>City</span><input name="city" maxlength="80"></label>
+        <label class="doar-nou"><span>Year founded</span><input name="founded" inputmode="numeric" pattern="[0-9]{{4}}" maxlength="4"></label>
+        <label class="doar-nou"><span>Category</span><select name="category"><option value="">Not sure</option>{opt_cat}</select></label>
+        <label class="doar-nou lat"><span>What it makes</span><textarea name="description" rows="3" maxlength="600"></textarea></label>
+        <label class="doar-nou"><span>Open source?</span><select name="open_source"><option value="">Not sure</option><option value="yes">Yes, all of it</option><option value="partly">Partly (the apps)</option><option value="no">No</option></select></label>
+        <label class="doar-nou"><span>Can it be self-hosted?</span><select name="self_hostable"><option value="">Not sure</option><option value="yes">Yes</option><option value="no">No</option></select></label>
+        <label class="doar-nou lat"><span>Which services can it replace?</span><input name="replaces" maxlength="300" placeholder="Gmail, Google Drive…"></label>
+        <label class="lat"><span class="doar-nou">Anything else</span><span class="doar-fix" hidden>What is wrong, and what is right? *</span><textarea name="note" rows="4" maxlength="2000"></textarea></label>
+        <label class="lat"><span>Source</span><input name="source" maxlength="300" placeholder="A link that confirms the details"></label>
+        <label class="lat"><span>Your email, if you want an answer</span><input name="contact" type="email" maxlength="120" autocomplete="email"></label>
+        <label class="capcana" aria-hidden="true"><span>Leave this empty</span><input name="website" tabindex="-1" autocomplete="off"></label>
+        <input type="hidden" name="token" value="">
+      </div>
+      <p class="trimite"><button class="buton" type="submit">Send the suggestion</button>
+      <small>Only what you write here is kept, to check and add the entry. Your email is optional and used only to answer you. No cookies.</small></p>
+      <noscript><p class="nota">The form needs JavaScript (a small check against spam). Without it, use GitHub or email.</p></noscript>
+    </form>
+  </section>
+</div>"""
+    pagina("suggest.html", f"Suggest a company · {NAME}", f"Suggest a European technology company for {NAME}, or a correction: through a form, GitHub or email.", corp, "suggest", [ld_fir])
 
 
 def eroare():
@@ -562,12 +622,13 @@ AddType text/csv .csv
 <FilesMatch "(?i)(\.(py|md|sh)$|^README|^LICENSE)">
   Require all denied
 </FilesMatch>
-RedirectMatch 403 ^/(tools|data)(/|$)
+RedirectMatch 403 ^/(tools|data|sugestii)(/|$)
 """)
 
 
 def main():
-    pagini = ["index.html", "alternatives.html", "countries.html", "about.html"]
+    pagini = ["index.html", "alternatives.html", "countries.html", "about.html", "suggest.html"]
+    propune()
     prima()
     alternative()
     tari_pag()
