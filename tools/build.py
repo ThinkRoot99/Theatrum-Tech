@@ -121,7 +121,7 @@ def head(title, description, path, ld=None, og_type="website", robots=None):
 def antet(activ=""):
     nav = [("/#atlas", "Atlas", "atlas"), ("/alternatives.html", "Alternatives", "alternatives"), ("/countries.html", "Countries", "countries"), ("/about.html", "About", "about")]
     links = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == activ else ""}>{t}</a>' for h, t, k in nav)
-    links += f'<a class="adauga" href="/suggest.html"{" aria-current=\"page\"" if activ == "suggest" else ""}>+ Add<span> a company</span></a>'
+    links += f'<a class="adauga" href="/suggest.html"{" aria-current=\"page\"" if activ == "suggest" else ""}>Suggest<span> a company</span></a>'
     return f'''<header class="sus">
   <div class="w">
     <a class="marca" href="/">{LOGO}<span>Theatrum <em>Tech</em></span></a>
