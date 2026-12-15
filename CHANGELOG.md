@@ -8,6 +8,7 @@
 - A page for every company, category and country; the European alternatives page; the tile map of Europe; search and filters.
 - Suggestions from visitors: the suggest page (a form on the site, a GitHub issue, a pull request or an email) and a correction link on every company.
 - Data downloads (JSON, CSV), an Atom feed, sitemap, structured data, light and dark themes, print styles.
+- A privacy page, linked from the footer, the suggestion form and the About page.
 
 ### Fixed
 - Email notices through authenticated SMTP (sugestii/smtp.php on the server, template in smtp.exemplu.php), for hosts where mail() does not work.

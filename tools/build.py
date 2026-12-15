@@ -137,7 +137,7 @@ def antet(activ=""):
 def subsol():
     return f'''<footer>
   <div class="w">
-    <nav aria-label="Footer"><a href="/#atlas">Atlas</a><a href="/alternatives.html">Alternatives</a><a href="/countries.html">Countries</a><a href="/about.html">About</a><a href="/suggest.html">Suggest a company</a><a href="mailto:{EMAIL}">Contact</a><a href="{REPO_GITHUB}">Source code</a><a href="/companies.json">JSON</a><a href="/companies.csv">CSV</a><a href="/feed.xml">RSS</a></nav>
+    <nav aria-label="Footer"><a href="/#atlas">Atlas</a><a href="/alternatives.html">Alternatives</a><a href="/countries.html">Countries</a><a href="/about.html">About</a><a href="/suggest.html">Suggest a company</a><a href="mailto:{EMAIL}">Contact</a><a href="/privacy.html">Privacy</a><a href="{REPO_GITHUB}">Source code</a><a href="/companies.json">JSON</a><a href="/companies.csv">CSV</a><a href="/feed.xml">RSS</a></nav>
     <p>Copyleft <span class="copyleft" aria-hidden="true">©</span> 2026 · {NAME} · A <a href="https://thinkopen.ro/">ThinkOpen</a> project.</p>
     <p>Data under CC BY-NC-SA 4.0, code under the MIT licence. Names and logos belong to their owners.</p>
   </div>
@@ -462,13 +462,44 @@ def despre():
   <h2>The data</h2>
   <p>Everything in the atlas is available as <a href="/companies.json">JSON</a> and <a href="/companies.csv">CSV</a>, under the <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> licence: you can reuse it for non-commercial purposes, as long as you credit {NAME} and share your changes under the same licence. New entries also arrive in the <a href="/feed.xml">RSS feed</a>.</p>
   <h2>Privacy</h2>
-  <p>This website uses no cookies, has no statistics and loads nothing from other servers. The server only keeps the usual access logs, for security. The light or dark choice is remembered in your own browser.</p>
-  <p>A suggestion sent through the form is kept only to check it and add the entry. The email address is optional and used only to answer you. Your IP address is not stored: only a scrambled fingerprint, for at most an hour, to stop floods of messages.</p>
+  <p>This website uses no cookies, has no statistics and loads nothing from other servers. The server only keeps the usual access logs, for security. The light or dark choice is remembered in your own browser. The details, including what happens to a suggestion you send, are in the <a href="/privacy.html">privacy policy</a>.</p>
   <h2>Who makes it</h2>
   <p>{NAME} is a <a href="https://thinkopen.ro/">ThinkOpen</a> project. It started in 2025 as EuroTech Atlas.</p>
   </div>
 </div>'''
     pagina("about.html", f"About · {NAME}", f"What {NAME} is, which companies get in, what the labels mean and how to suggest a company.", corp, "about", [ld_fir])
+
+
+def confidentialitate():
+    fir, ld_fir = bc(("Privacy", None))
+    corp = f'''<div class="w ingust">
+  {fir}
+  <header class="pagina-cap"><p class="supra">Privacy</p><h1>Privacy policy</h1>
+  <p class="lead">You can read the whole atlas without giving any personal data. Apart from the usual server logs, we only get what you write yourself, in the suggestion form or in an email.</p></header>
+  <div class="proza">
+  <h2>Who looks after your data</h2>
+  <p>The data controller is Moldovan Cristian, the person who makes and runs ThinkOpen, the home of {NAME}. There is no company behind the website. For any question about your data, write to <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+  <h2>What data is collected and why</h2>
+  <p>{NAME} has no accounts, no statistics and no advertising. Data reaches us in three ways, always on the basis of legitimate interest (Art. 6(1)(f) GDPR):</p>
+  <ul>
+    <li><strong>Server logs.</strong> Like any website, the server records the IP address, the page requested, the time and the browser for each visit. They are used only for security and to fix problems.</li>
+    <li><strong>The suggestion form.</strong> What you write about a company is saved on the server and sent to our mailbox, so that it can be checked and added. Your email address is optional and is used only to answer you. Your IP address is not saved with the suggestion. To limit suggestions to five per hour, the server keeps a scrambled fingerprint of it, which is deleted the next time the form is used after that hour.</li>
+    <li><strong>Emails.</strong> If you write to us, your address, your name and your message are used only to reply to you.</li>
+  </ul>
+  <h2>What becomes public</h2>
+  <p>Only the facts about the company, after they are checked. Your name and your email address are never published. Issues and pull requests on GitHub are public from the start and follow <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+  <h2>How long it is kept</h2>
+  <p>The hosting provider keeps the server logs for the period it sets, after which they are deleted automatically. Suggestions and emails are kept for as long as they are needed to check the entry and to answer you. On request, they are deleted sooner.</p>
+  <h2>Who else can see the data</h2>
+  <p>The data is not sold and not given to anyone for advertising. Only the hosting company, Hosterion, whose servers in the European Union hold the website and the mailbox, can see it. The website loads nothing from other servers.</p>
+  <h2>Cookies</h2>
+  <p>{NAME} uses no cookies. If you choose the light or the dark theme, the choice is remembered only in your browser and you can delete it from the browser settings.</p>
+  <h2>Your rights</h2>
+  <p>Under Regulation (EU) 2016/679 (GDPR), you have the right to know what data exists about you, to correct it, to have it erased, to restrict its use, to receive it in a format you can pass on and to object to its processing. Write to <a href="mailto:{EMAIL}">{EMAIL}</a>; you will get an answer within one month. If you are not satisfied, you can complain to the Romanian data protection authority (ANSPDCP), <a href="https://www.dataprotection.ro/">www.dataprotection.ro</a>, or to the authority in your country.</p>
+  <p>Last updated: December 2026.</p>
+  </div>
+</div>'''
+    pagina("privacy.html", f"Privacy · {NAME}", f"What data {NAME} collects, why, how long it is kept and what rights you have.", corp, "privacy", [ld_fir])
 
 
 def propune():
@@ -517,7 +548,7 @@ def propune():
         <label class="doar-nou lat"><span>Which services can it replace?</span><input name="replaces" maxlength="300" placeholder="Gmail, Google Drive…"></label>
         <label class="lat"><span class="doar-nou">Anything else</span><span class="doar-fix" hidden>What is wrong, and what is right? *</span><textarea name="note" rows="4" maxlength="2000"></textarea></label>
         <label class="lat"><span>Source</span><input name="source" maxlength="300" placeholder="A link that confirms the details"></label>
-        <label class="lat"><span>Your email, if you want an answer</span><input name="contact" type="email" maxlength="120" autocomplete="email"></label>
+        <label class="lat"><span>Your email, if you want an answer (<a href="/privacy.html">privacy</a>)</span><input name="contact" type="email" maxlength="120" autocomplete="email"></label>
         <label class="capcana" aria-hidden="true"><span>Leave this empty</span><input name="website" tabindex="-1" autocomplete="off"></label>
         <input type="hidden" name="token" value="">
       </div>
@@ -635,12 +666,13 @@ RedirectMatch 403 /\.(?!well-known)
 
 
 def main():
-    pagini = ["index.html", "alternatives.html", "countries.html", "about.html", "suggest.html"]
+    pagini = ["index.html", "alternatives.html", "countries.html", "about.html", "suggest.html", "privacy.html"]
     propune()
     prima()
     alternative()
     tari_pag()
     despre()
+    confidentialitate()
     eroare()
     for c in CO:
         companie(c)
