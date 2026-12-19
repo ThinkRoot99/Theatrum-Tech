@@ -16,6 +16,14 @@
     <summary>Irish company behind Kratos, an open-source app and firmware for monitoring home Bitcoin miners, and a solo mining pool with its servers in Germany. It also sells mining hardware online.</summary>
   </entry>
   <entry>
+    <title>Geomys (Italy)</title>
+    <link href="https://theatrum.thinkopen.ro/company/geomys.html"/>
+    <id>https://theatrum.thinkopen.ro/company/geomys.html</id>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <category term="Security &amp; privacy"/>
+    <summary>Open-source maintainers of Go&#x27;s cryptography and tools such as age and mkcert. Its Italian company runs the Tuscolo and Trastevere Certificate Transparency logs on servers in Europe and has announced Magnolia, a free post-quantum certificate authority.</summary>
+  </entry>
+  <entry>
     <title>Zalando (Germany)</title>
     <link href="https://theatrum.thinkopen.ro/company/zalando.html"/>
     <id>https://theatrum.thinkopen.ro/company/zalando.html</id>
@@ -318,13 +326,5 @@
     <updated>2026-12-07T12:00:00Z</updated>
     <category term="Payments &amp; finance"/>
     <summary>Company cards and automatic expense reports for small and medium businesses.</summary>
-  </entry>
-  <entry>
-    <title>Personio (Germany)</title>
-    <link href="https://theatrum.thinkopen.ro/company/personio.html"/>
-    <id>https://theatrum.thinkopen.ro/company/personio.html</id>
-    <updated>2026-12-07T12:00:00Z</updated>
-    <category term="Business software"/>
-    <summary>HR software for small and medium companies: recruiting, absences, payroll and performance.</summary>
   </entry>
 </feed>

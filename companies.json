@@ -3,7 +3,7 @@
   "url": "https://theatrum.thinkopen.ro/",
   "license": "CC BY-NC-SA 4.0",
   "updated": "2026-12-19",
-  "count": 130,
+  "count": 131,
   "companies": [
     {
       "slug": "adyen",
@@ -1040,6 +1040,33 @@
       "country_name": "Germany",
       "category_name": "Developer tools",
       "page": "https://theatrum.thinkopen.ro/company/forgejo.html"
+    },
+    {
+      "slug": "geomys",
+      "name": "Geomys",
+      "url": "https://geomys.org",
+      "country": "IT",
+      "city": "Rome",
+      "founded": 2024,
+      "category": "security",
+      "description": "Open-source maintainers of Go's cryptography and tools such as age and mkcert. Its Italian company runs the Tuscolo and Trastevere Certificate Transparency logs on servers in Europe and has announced Magnolia, a free post-quantum certificate authority.",
+      "products": [
+        "age",
+        "mkcert",
+        "Sunlight",
+        "Tuscolo",
+        "Magnolia (announced)"
+      ],
+      "open_source": "partly",
+      "license": "BSD-3-Clause, ISC",
+      "self_hostable": true,
+      "replaces": [],
+      "owner": null,
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "country_name": "Italy",
+      "category_name": "Security & privacy",
+      "page": "https://theatrum.thinkopen.ro/company/geomys.html"
     },
     {
       "slug": "gigaset",
