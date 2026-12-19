@@ -5,8 +5,16 @@
   <link href="https://theatrum.thinkopen.ro/"/>
   <link rel="self" href="https://theatrum.thinkopen.ro/feed.xml"/>
   <id>https://theatrum.thinkopen.ro/</id>
-  <updated>2026-12-07T12:00:00Z</updated>
+  <updated>2026-12-19T12:00:00Z</updated>
   <author><name>ThinkOpen</name></author>
+  <entry>
+    <title>Mineshop (Ireland)</title>
+    <link href="https://theatrum.thinkopen.ro/company/mineshop.html"/>
+    <id>https://theatrum.thinkopen.ro/company/mineshop.html</id>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <category term="Payments &amp; finance"/>
+    <summary>Irish company behind Kratos, an open-source app and firmware for monitoring home Bitcoin miners, and a solo mining pool with its servers in Germany. It also sells mining hardware online.</summary>
+  </entry>
   <entry>
     <title>Zalando (Germany)</title>
     <link href="https://theatrum.thinkopen.ro/company/zalando.html"/>
@@ -318,13 +326,5 @@
     <updated>2026-12-07T12:00:00Z</updated>
     <category term="Business software"/>
     <summary>HR software for small and medium companies: recruiting, absences, payroll and performance.</summary>
-  </entry>
-  <entry>
-    <title>Payhawk (Bulgaria)</title>
-    <link href="https://theatrum.thinkopen.ro/company/payhawk.html"/>
-    <id>https://theatrum.thinkopen.ro/company/payhawk.html</id>
-    <updated>2026-12-07T12:00:00Z</updated>
-    <category term="Payments &amp; finance"/>
-    <summary>Company cards, expenses and payments in one platform.</summary>
   </entry>
 </feed>

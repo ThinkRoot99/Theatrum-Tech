@@ -3,7 +3,7 @@
   "url": "https://theatrum.thinkopen.ro/",
   "license": "CC BY-NC-SA 4.0",
   "updated": "2026-12-19",
-  "count": 129,
+  "count": 130,
   "companies": [
     {
       "slug": "adyen",
@@ -1576,6 +1576,30 @@
       "country_name": "Poland",
       "category_name": "Phones & devices",
       "page": "https://theatrum.thinkopen.ro/company/maxcom.html"
+    },
+    {
+      "slug": "mineshop",
+      "name": "Mineshop",
+      "url": "https://mineshop.eu",
+      "country": "IE",
+      "city": "Dublin",
+      "founded": 2016,
+      "category": "fintech",
+      "description": "Irish company behind Kratos, an open-source app and firmware for monitoring home Bitcoin miners, and a solo mining pool with its servers in Germany. It also sells mining hardware online.",
+      "products": [
+        "Kratos",
+        "Mineshop Solo Pool"
+      ],
+      "open_source": "partly",
+      "license": "MIT",
+      "self_hostable": false,
+      "replaces": [],
+      "owner": null,
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "country_name": "Ireland",
+      "category_name": "Payments & finance",
+      "page": "https://theatrum.thinkopen.ro/company/mineshop.html"
     },
     {
       "slug": "mistral-ai",
