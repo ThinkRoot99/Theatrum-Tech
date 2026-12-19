@@ -40,7 +40,7 @@ The fields:
 | `owner` | `null`, or `{"name": "VTech", "country": "HK"}` when owned from outside Europe |
 | `added`, `checked` | `YYYY-MM-DD` |
 
-What gets in: a company or project founded in Europe or with its main legal entity in Europe (see the About page).
+What gets in: a company or project founded in Europe or with its main legal entity in Europe; hardware sold under its own brand (wherever it is manufactured), software made in Europe, online services running on servers in Europe; no shops that resell other brands (see the About page).
 
 ## Licence
 

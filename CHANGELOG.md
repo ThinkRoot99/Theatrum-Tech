@@ -10,6 +10,9 @@
 - Data downloads (JSON, CSV), an Atom feed, sitemap, structured data, light and dark themes, print styles.
 - A privacy page, linked from the footer, the suggestion form and the About page.
 
+### Changed
+- The About page states the rules in full: hardware sold under the company's own brand, software made in Europe, online services running on servers in Europe, and no shops that resell other brands.
+
 ### Fixed
 - Email notices through authenticated SMTP (sugestii/smtp.php on the server, template in smtp.exemplu.php), for hosts where mail() does not work.
 - The suggestion form no longer fails with an error 500 when the server cannot send email: the suggestion is saved and the reason goes to sugestii/erori.log.
