@@ -5,8 +5,16 @@
   <link href="https://theatrum.thinkopen.ro/"/>
   <link rel="self" href="https://theatrum.thinkopen.ro/feed.xml"/>
   <id>https://theatrum.thinkopen.ro/</id>
-  <updated>2026-12-19T12:00:00Z</updated>
+  <updated>2026-12-20T12:00:00Z</updated>
   <author><name>ThinkOpen</name></author>
+  <entry>
+    <title>Prosper Social (France)</title>
+    <link href="https://theatrum.thinkopen.ro/company/prosper-social.html"/>
+    <id>https://theatrum.thinkopen.ro/company/prosper-social.html</id>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <category term="Messaging &amp; social"/>
+    <summary>Social platform for creators: posts, articles, newsletters, podcasts and paid subscriptions in one place, with no ads.</summary>
+  </entry>
   <entry>
     <title>Mineshop (Ireland)</title>
     <link href="https://theatrum.thinkopen.ro/company/mineshop.html"/>
@@ -318,13 +326,5 @@
     <updated>2026-12-07T12:00:00Z</updated>
     <category term="Email"/>
     <summary>Green, ad-free email that can be paid for anonymously, with calendar and address book.</summary>
-  </entry>
-  <entry>
-    <title>Pleo (Denmark)</title>
-    <link href="https://theatrum.thinkopen.ro/company/pleo.html"/>
-    <id>https://theatrum.thinkopen.ro/company/pleo.html</id>
-    <updated>2026-12-07T12:00:00Z</updated>
-    <category term="Payments &amp; finance"/>
-    <summary>Company cards and automatic expense reports for small and medium businesses.</summary>
   </entry>
 </feed>
