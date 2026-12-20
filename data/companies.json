@@ -1448,10 +1448,12 @@
       "city": "Dublin",
       "founded": 2016,
       "category": "fintech",
-      "description": "Irish company behind Kratos, an open-source app and firmware for monitoring home Bitcoin miners, and a solo mining pool with its servers in Germany. It also sells mining hardware online.",
+      "description": "Irish company behind Kratos, an open-source app and firmware for monitoring home Bitcoin miners, and a solo mining pool with its servers in Germany, HashStrike, where you rent Bitcoin hashrate by the day for solo mining, and SoloBlocks.io, a live tracker of blocks found by solo miners. It also sells mining hardware online.",
       "products": [
         "Kratos",
-        "Mineshop Solo Pool"
+        "Mineshop Solo Pool",
+        "HashStrike",
+        "SoloBlocks.io"
       ],
       "open_source": "partly",
       "license": "MIT",
@@ -1459,7 +1461,7 @@
       "replaces": [],
       "owner": null,
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     {
       "slug": "mistral-ai",
