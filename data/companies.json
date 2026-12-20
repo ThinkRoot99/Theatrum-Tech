@@ -2124,6 +2124,31 @@
       "checked": "2026-12-07"
     },
     {
+      "slug": "prosper-social",
+      "name": "Prosper Social",
+      "url": "https://prosper-social.com",
+      "country": "FR",
+      "city": "Paris",
+      "founded": null,
+      "category": "messaging",
+      "description": "Social platform for creators: posts, articles, newsletters, podcasts and paid subscriptions in one place, with no ads.",
+      "products": [
+        "Prosper Social",
+        "Prosper Studio"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Substack",
+        "Patreon",
+        "X"
+      ],
+      "owner": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20"
+    },
+    {
       "slug": "proton",
       "name": "Proton",
       "url": "https://proton.me",

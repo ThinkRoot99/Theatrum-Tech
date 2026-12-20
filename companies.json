@@ -2,8 +2,8 @@
   "name": "Theatrum Tech",
   "url": "https://theatrum.thinkopen.ro/",
   "license": "CC BY-NC-SA 4.0",
-  "updated": "2026-12-19",
-  "count": 131,
+  "updated": "2026-12-20",
+  "count": 132,
   "companies": [
     {
       "slug": "adyen",
@@ -2373,6 +2373,34 @@
       "country_name": "Hungary",
       "category_name": "Office & collaboration",
       "page": "https://theatrum.thinkopen.ro/company/prezi.html"
+    },
+    {
+      "slug": "prosper-social",
+      "name": "Prosper Social",
+      "url": "https://prosper-social.com",
+      "country": "FR",
+      "city": "Paris",
+      "founded": null,
+      "category": "messaging",
+      "description": "Social platform for creators: posts, articles, newsletters, podcasts and paid subscriptions in one place, with no ads.",
+      "products": [
+        "Prosper Social",
+        "Prosper Studio"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Substack",
+        "Patreon",
+        "X"
+      ],
+      "owner": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "country_name": "France",
+      "category_name": "Messaging & social",
+      "page": "https://theatrum.thinkopen.ro/company/prosper-social.html"
     },
     {
       "slug": "proton",
