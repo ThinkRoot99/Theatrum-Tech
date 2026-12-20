@@ -2592,9 +2592,12 @@
       "replaces": [
         "Google Search"
       ],
-      "owner": null,
+      "owner": {
+        "name": "System1",
+        "country": "US"
+      },
       "added": "2025-02-01",
-      "checked": "2026-12-07"
+      "checked": "2026-12-20"
     },
     {
       "slug": "stmicroelectronics",

@@ -2,7 +2,7 @@
   "name": "Theatrum Tech",
   "url": "https://theatrum.thinkopen.ro/",
   "license": "CC BY-NC-SA 4.0",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "count": 131,
   "companies": [
     {
@@ -2900,9 +2900,12 @@
       "replaces": [
         "Google Search"
       ],
-      "owner": null,
+      "owner": {
+        "name": "System1",
+        "country": "US"
+      },
       "added": "2025-02-01",
-      "checked": "2026-12-07",
+      "checked": "2026-12-20",
       "country_name": "Netherlands",
       "category_name": "Browsers & search",
       "page": "https://theatrum.thinkopen.ro/company/startpage.html"

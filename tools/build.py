@@ -449,7 +449,7 @@ def despre():
     <li>A company or project is listed if it was founded in Europe or if its main legal entity is in Europe, in the EU or not.</li>
     <li>Hardware is listed when the company sells it under its own brand, wherever it is manufactured.</li>
     <li>Software is listed when it is made in Europe.</li>
-    <li>Online services, cloud and other software as a service are listed when they run on servers in Europe.</li>
+    <li>Online services, cloud and other software as a service are listed when the company that runs them is European, wherever its servers are.</li>
     <li>Shops that resell other companies' brands are not listed.</li>
     <li>Open-source projects are listed when the foundation, association or company that runs them is in Europe, or, for community projects without one, when they were started in Europe.</li>
     <li>When a company is owned by a group from outside Europe, its page says so, with the owner and its country.</li>
