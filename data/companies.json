@@ -538,6 +538,29 @@
       "checked": "2026-12-07"
     },
     {
+      "slug": "coda-one",
+      "name": "Coda One",
+      "url": "https://www.codaone.ai",
+      "country": "GB",
+      "city": "London",
+      "founded": 2023,
+      "category": "ai",
+      "description": "Writing tools run by Coda Web3 Creative Ltd: an AI text detector, a rewriter that smooths stiff wording, and a grammar checker, aimed mainly at students and writers.",
+      "products": [
+        "Coda One"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "GPTZero",
+        "Grammarly"
+      ],
+      "owner": null,
+      "added": "2026-12-27",
+      "checked": "2026-12-27"
+    },
+    {
       "slug": "codeberg",
       "name": "Codeberg",
       "url": "https://codeberg.org",
@@ -1322,6 +1345,26 @@
       "owner": null,
       "added": "2026-12-07",
       "checked": "2026-12-07"
+    },
+    {
+      "slug": "lexio-rent",
+      "name": "Lexio Rent",
+      "url": "https://lexio.rent",
+      "country": "FR",
+      "city": "Paris",
+      "founded": 2026,
+      "category": "business",
+      "description": "Rental management software for companies that rent out cars, vans and motorcycles: booking calendar, e-signed contracts, photo check-in, deposits, invoicing and maintenance. Available in French, English and German.",
+      "products": [
+        "Lexio Rent"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [],
+      "owner": null,
+      "added": "2026-12-27",
+      "checked": "2026-12-27"
     },
     {
       "slug": "logitech",

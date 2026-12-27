@@ -2,8 +2,8 @@
   "name": "Theatrum Tech",
   "url": "https://theatrum.thinkopen.ro/",
   "license": "CC BY-NC-SA 4.0",
-  "updated": "2026-12-20",
-  "count": 131,
+  "updated": "2026-12-27",
+  "count": 133,
   "companies": [
     {
       "slug": "adyen",
@@ -586,6 +586,32 @@
       "country_name": "Germany",
       "category_name": "Business software",
       "page": "https://theatrum.thinkopen.ro/company/celonis.html"
+    },
+    {
+      "slug": "coda-one",
+      "name": "Coda One",
+      "url": "https://www.codaone.ai",
+      "country": "GB",
+      "city": "London",
+      "founded": 2023,
+      "category": "ai",
+      "description": "Writing tools run by Coda Web3 Creative Ltd: an AI text detector, a rewriter that smooths stiff wording, and a grammar checker, aimed mainly at students and writers.",
+      "products": [
+        "Coda One"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "GPTZero",
+        "Grammarly"
+      ],
+      "owner": null,
+      "added": "2026-12-27",
+      "checked": "2026-12-27",
+      "country_name": "United Kingdom",
+      "category_name": "Artificial intelligence",
+      "page": "https://theatrum.thinkopen.ro/company/coda-one.html"
     },
     {
       "slug": "codeberg",
@@ -1471,6 +1497,29 @@
       "country_name": "Belgium",
       "category_name": "Games",
       "page": "https://theatrum.thinkopen.ro/company/larian-studios.html"
+    },
+    {
+      "slug": "lexio-rent",
+      "name": "Lexio Rent",
+      "url": "https://lexio.rent",
+      "country": "FR",
+      "city": "Paris",
+      "founded": 2026,
+      "category": "business",
+      "description": "Rental management software for companies that rent out cars, vans and motorcycles: booking calendar, e-signed contracts, photo check-in, deposits, invoicing and maintenance. Available in French, English and German.",
+      "products": [
+        "Lexio Rent"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [],
+      "owner": null,
+      "added": "2026-12-27",
+      "checked": "2026-12-27",
+      "country_name": "France",
+      "category_name": "Business software",
+      "page": "https://theatrum.thinkopen.ro/company/lexio-rent.html"
     },
     {
       "slug": "logitech",

@@ -5,8 +5,24 @@
   <link href="https://theatrum.thinkopen.ro/"/>
   <link rel="self" href="https://theatrum.thinkopen.ro/feed.xml"/>
   <id>https://theatrum.thinkopen.ro/</id>
-  <updated>2026-12-19T12:00:00Z</updated>
+  <updated>2026-12-27T12:00:00Z</updated>
   <author><name>ThinkOpen</name></author>
+  <entry>
+    <title>Lexio Rent (France)</title>
+    <link href="https://theatrum.thinkopen.ro/company/lexio-rent.html"/>
+    <id>https://theatrum.thinkopen.ro/company/lexio-rent.html</id>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <category term="Business software"/>
+    <summary>Rental management software for companies that rent out cars, vans and motorcycles: booking calendar, e-signed contracts, photo check-in, deposits, invoicing and maintenance. Available in French, English and German.</summary>
+  </entry>
+  <entry>
+    <title>Coda One (United Kingdom)</title>
+    <link href="https://theatrum.thinkopen.ro/company/coda-one.html"/>
+    <id>https://theatrum.thinkopen.ro/company/coda-one.html</id>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <category term="Artificial intelligence"/>
+    <summary>Writing tools run by Coda Web3 Creative Ltd: an AI text detector, a rewriter that smooths stiff wording, and a grammar checker, aimed mainly at students and writers.</summary>
+  </entry>
   <entry>
     <title>Mineshop (Ireland)</title>
     <link href="https://theatrum.thinkopen.ro/company/mineshop.html"/>
@@ -310,21 +326,5 @@
     <updated>2026-12-07T12:00:00Z</updated>
     <category term="Office &amp; collaboration"/>
     <summary>Presentation software with a zooming canvas instead of slides.</summary>
-  </entry>
-  <entry>
-    <title>Posteo (Germany)</title>
-    <link href="https://theatrum.thinkopen.ro/company/posteo.html"/>
-    <id>https://theatrum.thinkopen.ro/company/posteo.html</id>
-    <updated>2026-12-07T12:00:00Z</updated>
-    <category term="Email"/>
-    <summary>Green, ad-free email that can be paid for anonymously, with calendar and address book.</summary>
-  </entry>
-  <entry>
-    <title>Pleo (Denmark)</title>
-    <link href="https://theatrum.thinkopen.ro/company/pleo.html"/>
-    <id>https://theatrum.thinkopen.ro/company/pleo.html</id>
-    <updated>2026-12-07T12:00:00Z</updated>
-    <category term="Payments &amp; finance"/>
-    <summary>Company cards and automatic expense reports for small and medium businesses.</summary>
   </entry>
 </feed>
