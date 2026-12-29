@@ -538,6 +538,30 @@
       "checked": "2026-12-07"
     },
     {
+      "slug": "celtucom",
+      "name": "Celtucom",
+      "url": "https://celtucom.com",
+      "country": "NL",
+      "city": "Amsterdam",
+      "founded": null,
+      "category": "business",
+      "description": "Workforce management for shift-based teams: mobile clock-in, shift scheduling, timesheets, time off and team chat. Run by ITProposal B.V.",
+      "products": [
+        "Celtucom"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Deputy",
+        "When I Work",
+        "Homebase"
+      ],
+      "owner": null,
+      "added": "2026-12-30",
+      "checked": "2026-12-30"
+    },
+    {
       "slug": "coda-one",
       "name": "Coda One",
       "url": "https://www.codaone.ai",

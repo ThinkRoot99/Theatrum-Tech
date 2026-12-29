@@ -9,7 +9,7 @@
 - Suggestions from visitors: the suggest page (a form on the site, a GitHub issue, a pull request or an email) and a correction link on every company.
 - Data downloads (JSON, CSV), an Atom feed, sitemap, structured data, light and dark themes, print styles.
 - A privacy page, linked from the footer, the suggestion form and the About page.
-- Lexio Rent (France) and Coda One (United Kingdom), suggested by visitors; 133 entries.
+- Lexio Rent (France), Coda One (United Kingdom) and Celtucom (Netherlands), suggested by visitors; 134 entries.
 
 ### Changed
 - The About page states the rules in full: hardware sold under the company's own brand, software made in Europe, online services run by a European company, wherever the servers are, and no shops that resell other brands.

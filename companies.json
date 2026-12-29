@@ -2,8 +2,8 @@
   "name": "Theatrum Tech",
   "url": "https://theatrum.thinkopen.ro/",
   "license": "CC BY-NC-SA 4.0",
-  "updated": "2026-12-27",
-  "count": 133,
+  "updated": "2026-12-29",
+  "count": 134,
   "companies": [
     {
       "slug": "adyen",
@@ -586,6 +586,33 @@
       "country_name": "Germany",
       "category_name": "Business software",
       "page": "https://theatrum.thinkopen.ro/company/celonis.html"
+    },
+    {
+      "slug": "celtucom",
+      "name": "Celtucom",
+      "url": "https://celtucom.com",
+      "country": "NL",
+      "city": "Amsterdam",
+      "founded": null,
+      "category": "business",
+      "description": "Workforce management for shift-based teams: mobile clock-in, shift scheduling, timesheets, time off and team chat. Run by ITProposal B.V.",
+      "products": [
+        "Celtucom"
+      ],
+      "open_source": "no",
+      "license": "",
+      "self_hostable": false,
+      "replaces": [
+        "Deputy",
+        "When I Work",
+        "Homebase"
+      ],
+      "owner": null,
+      "added": "2026-12-30",
+      "checked": "2026-12-30",
+      "country_name": "Netherlands",
+      "category_name": "Business software",
+      "page": "https://theatrum.thinkopen.ro/company/celtucom.html"
     },
     {
       "slug": "coda-one",

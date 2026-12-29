@@ -5,8 +5,16 @@
   <link href="https://theatrum.thinkopen.ro/"/>
   <link rel="self" href="https://theatrum.thinkopen.ro/feed.xml"/>
   <id>https://theatrum.thinkopen.ro/</id>
-  <updated>2026-12-27T12:00:00Z</updated>
+  <updated>2026-12-30T12:00:00Z</updated>
   <author><name>ThinkOpen</name></author>
+  <entry>
+    <title>Celtucom (Netherlands)</title>
+    <link href="https://theatrum.thinkopen.ro/company/celtucom.html"/>
+    <id>https://theatrum.thinkopen.ro/company/celtucom.html</id>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <category term="Business software"/>
+    <summary>Workforce management for shift-based teams: mobile clock-in, shift scheduling, timesheets, time off and team chat. Run by ITProposal B.V.</summary>
+  </entry>
   <entry>
     <title>Lexio Rent (France)</title>
     <link href="https://theatrum.thinkopen.ro/company/lexio-rent.html"/>
@@ -318,13 +326,5 @@
     <updated>2026-12-07T12:00:00Z</updated>
     <category term="Music, video &amp; streaming"/>
     <summary>High-resolution music streaming and download store, with editorial content written by music journalists.</summary>
-  </entry>
-  <entry>
-    <title>Prezi (Hungary)</title>
-    <link href="https://theatrum.thinkopen.ro/company/prezi.html"/>
-    <id>https://theatrum.thinkopen.ro/company/prezi.html</id>
-    <updated>2026-12-07T12:00:00Z</updated>
-    <category term="Office &amp; collaboration"/>
-    <summary>Presentation software with a zooming canvas instead of slides.</summary>
   </entry>
 </feed>
